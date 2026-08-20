@@ -1,0 +1,901 @@
+date,channel,campaign,impressions,clicks,spend,conversions,revenue
+2026-01-02,Paid Search,Paid Search | Growth 1,17087,263,634.19,14,1163.2
+2026-01-02,Paid Social,Paid Social | Growth 2,54151,906,1477.64,26,2207.87
+2026-01-02,Email,Email | Growth 3,57712,1396,636.36,99,12120.48
+2026-01-02,Display,Display | Growth 4,36636,922,958.87,18,1466.03
+2026-01-02,Affiliate,Affiliate | Growth 5,58716,1519,2875.33,61,7955.48
+2026-01-03,Paid Search,Paid Search | Growth 1,57645,1015,2410.9,50,5160.15
+2026-01-03,Paid Social,Paid Social | Growth 2,39606,832,1336.81,34,4428.35
+2026-01-03,Email,Email | Growth 3,14777,306,125.19,22,1941.09
+2026-01-03,Display,Display | Growth 4,37700,825,857.93,17,1727.31
+2026-01-03,Affiliate,Affiliate | Growth 5,19487,533,1023.15,24,2374.17
+2026-01-04,Paid Search,Paid Search | Growth 1,62117,1253,2616.12,69,5409.43
+2026-01-04,Paid Social,Paid Social | Growth 2,28434,589,943.05,13,1562.07
+2026-01-04,Email,Email | Growth 3,43201,881,343.36,69,7872.47
+2026-01-04,Display,Display | Growth 4,37857,1000,1114.35,16,1796.4
+2026-01-04,Affiliate,Affiliate | Growth 5,43738,1214,2099.52,51,5180.72
+2026-01-05,Paid Search,Paid Search | Growth 1,43506,876,1934.94,39,3534.68
+2026-01-05,Paid Social,Paid Social | Growth 2,58460,1241,1844.14,42,4539.35
+2026-01-05,Email,Email | Growth 3,15881,355,154.0,24,2926.97
+2026-01-05,Display,Display | Growth 4,30546,705,711.92,8,823.53
+2026-01-05,Affiliate,Affiliate | Growth 5,21942,544,979.4,25,2890.03
+2026-01-06,Paid Search,Paid Search | Growth 1,40653,721,1557.85,37,3608.9
+2026-01-06,Paid Social,Paid Social | Growth 2,37868,620,887.58,16,2033.01
+2026-01-06,Email,Email | Growth 3,40621,855,392.8,59,6886.01
+2026-01-06,Display,Display | Growth 4,52143,1129,1185.33,14,1774.37
+2026-01-06,Affiliate,Affiliate | Growth 5,19930,432,747.42,19,1663.37
+2026-01-07,Paid Search,Paid Search | Growth 1,38756,557,1318.05,27,2735.99
+2026-01-07,Paid Social,Paid Social | Growth 2,30398,729,1163.81,18,1808.16
+2026-01-07,Email,Email | Growth 3,48500,1093,458.51,82,7035.95
+2026-01-07,Display,Display | Growth 4,51363,1080,1109.73,14,1531.28
+2026-01-07,Affiliate,Affiliate | Growth 5,18737,422,773.41,18,2335.72
+2026-01-08,Paid Search,Paid Search | Growth 1,36933,693,1429.12,42,4388.92
+2026-01-08,Paid Social,Paid Social | Growth 2,40609,854,1342.69,17,1571.08
+2026-01-08,Email,Email | Growth 3,67623,1417,587.87,99,12139.36
+2026-01-08,Display,Display | Growth 4,31972,779,795.25,9,754.77
+2026-01-08,Affiliate,Affiliate | Growth 5,51133,1322,2487.63,59,4945.26
+2026-01-09,Paid Search,Paid Search | Growth 1,51910,869,1849.75,40,4318.48
+2026-01-09,Paid Social,Paid Social | Growth 2,44665,801,1318.09,21,2718.59
+2026-01-09,Email,Email | Growth 3,34504,792,333.64,56,7198.6
+2026-01-09,Display,Display | Growth 4,23517,537,583.03,6,756.9
+2026-01-09,Affiliate,Affiliate | Growth 5,22587,676,1311.9,29,3074.53
+2026-01-10,Paid Search,Paid Search | Growth 1,40509,751,1744.38,43,3573.35
+2026-01-10,Paid Social,Paid Social | Growth 2,31568,752,1110.22,18,1638.22
+2026-01-10,Email,Email | Growth 3,15036,395,154.4,27,2979.9
+2026-01-10,Display,Display | Growth 4,20324,431,456.11,9,1174.31
+2026-01-10,Affiliate,Affiliate | Growth 5,42242,1081,1756.64,55,4681.51
+2026-01-11,Paid Search,Paid Search | Growth 1,42627,835,1736.65,43,4966.08
+2026-01-11,Paid Social,Paid Social | Growth 2,58188,1036,1703.47,36,4244.58
+2026-01-11,Email,Email | Growth 3,47339,1045,405.87,76,7559.66
+2026-01-11,Display,Display | Growth 4,70320,1863,2116.05,45,4206.06
+2026-01-11,Affiliate,Affiliate | Growth 5,30915,750,1221.71,33,3703.74
+2026-01-12,Paid Search,Paid Search | Growth 1,62975,1147,2539.0,74,8153.79
+2026-01-12,Paid Social,Paid Social | Growth 2,19609,350,575.52,8,963.02
+2026-01-12,Email,Email | Growth 3,63340,1584,709.11,107,9690.2
+2026-01-12,Display,Display | Growth 4,14412,340,381.93,5,491.03
+2026-01-12,Affiliate,Affiliate | Growth 5,68031,1752,3385.38,64,5848.53
+2026-01-13,Paid Search,Paid Search | Growth 1,38723,572,1350.32,34,2845.29
+2026-01-13,Paid Social,Paid Social | Growth 2,65779,1255,1807.59,49,4643.15
+2026-01-13,Email,Email | Growth 3,17392,371,168.94,27,2521.12
+2026-01-13,Display,Display | Growth 4,47720,981,975.75,16,1398.89
+2026-01-13,Affiliate,Affiliate | Growth 5,22560,555,1017.21,27,2679.91
+2026-01-14,Paid Search,Paid Search | Growth 1,62950,1141,2759.8,55,4419.12
+2026-01-14,Paid Social,Paid Social | Growth 2,32494,641,943.75,24,2411.48
+2026-01-14,Email,Email | Growth 3,30362,583,261.19,42,5373.54
+2026-01-14,Display,Display | Growth 4,16454,323,379.71,6,785.38
+2026-01-14,Affiliate,Affiliate | Growth 5,32655,870,1610.63,37,3154.84
+2026-01-15,Paid Search,Paid Search | Growth 1,61684,1071,2416.6,63,6488.44
+2026-01-15,Paid Social,Paid Social | Growth 2,60611,1238,1829.27,36,3736.99
+2026-01-15,Email,Email | Growth 3,36676,836,332.34,52,5084.83
+2026-01-15,Display,Display | Growth 4,57781,1377,1570.97,22,2843.24
+2026-01-15,Affiliate,Affiliate | Growth 5,33222,912,1635.33,45,4811.11
+2026-01-16,Paid Search,Paid Search | Growth 1,71490,1365,3258.22,68,7628.07
+2026-01-16,Paid Social,Paid Social | Growth 2,64748,1182,1918.17,29,3350.05
+2026-01-16,Email,Email | Growth 3,43953,974,418.44,72,8437.58
+2026-01-16,Display,Display | Growth 4,65481,1691,2022.28,29,3763.61
+2026-01-16,Affiliate,Affiliate | Growth 5,23839,709,1348.34,28,3614.39
+2026-01-17,Paid Search,Paid Search | Growth 1,62099,1122,2569.98,54,6008.74
+2026-01-17,Paid Social,Paid Social | Growth 2,23825,545,856.99,10,1062.22
+2026-01-17,Email,Email | Growth 3,24040,533,237.26,42,4635.88
+2026-01-17,Display,Display | Growth 4,22097,562,570.86,14,1589.34
+2026-01-17,Affiliate,Affiliate | Growth 5,69979,1967,3734.85,94,9025.55
+2026-01-18,Paid Search,Paid Search | Growth 1,58485,1087,2333.51,51,4843.97
+2026-01-18,Paid Social,Paid Social | Growth 2,68194,1337,1926.37,48,4879.05
+2026-01-18,Email,Email | Growth 3,58440,1502,637.53,100,12013.63
+2026-01-18,Display,Display | Growth 4,36966,965,1035.25,23,2685.46
+2026-01-18,Affiliate,Affiliate | Growth 5,65039,1781,3430.55,76,6428.37
+2026-01-19,Paid Search,Paid Search | Growth 1,71562,1575,3675.65,82,8407.72
+2026-01-19,Paid Social,Paid Social | Growth 2,57670,972,1494.11,26,2451.91
+2026-01-19,Email,Email | Growth 3,63917,1489,660.56,95,12524.79
+2026-01-19,Display,Display | Growth 4,16443,375,440.29,8,1055.61
+2026-01-19,Affiliate,Affiliate | Growth 5,67186,1635,3031.36,78,9862.3
+2026-01-20,Paid Search,Paid Search | Growth 1,66338,1077,2250.24,57,5056.07
+2026-01-20,Paid Social,Paid Social | Growth 2,15545,295,471.54,8,626.35
+2026-01-20,Email,Email | Growth 3,23297,396,176.35,25,3096.7
+2026-01-20,Display,Display | Growth 4,16925,377,439.66,6,718.16
+2026-01-20,Affiliate,Affiliate | Growth 5,65284,1914,3128.35,76,6440.69
+2026-01-21,Paid Search,Paid Search | Growth 1,56331,1000,2360.33,52,6445.98
+2026-01-21,Paid Social,Paid Social | Growth 2,41139,670,974.74,19,2210.36
+2026-01-21,Email,Email | Growth 3,23252,611,262.34,44,4896.35
+2026-01-21,Display,Display | Growth 4,14062,332,380.51,7,580.67
+2026-01-21,Affiliate,Affiliate | Growth 5,16375,403,795.04,16,1925.45
+2026-01-22,Paid Search,Paid Search | Growth 1,29310,551,1151.76,32,3016.72
+2026-01-22,Paid Social,Paid Social | Growth 2,52588,857,1381.42,25,3219.8
+2026-01-22,Email,Email | Growth 3,23424,507,208.85,40,3377.51
+2026-01-22,Display,Display | Growth 4,22847,552,580.25,12,1213.28
+2026-01-22,Affiliate,Affiliate | Growth 5,61680,1599,2827.43,63,5654.37
+2026-01-23,Paid Search,Paid Search | Growth 1,51022,653,1415.49,32,3219.0
+2026-01-23,Paid Social,Paid Social | Growth 2,42874,976,1534.72,31,3593.15
+2026-01-23,Email,Email | Growth 3,42683,908,392.99,67,8074.93
+2026-01-23,Display,Display | Growth 4,34675,733,826.62,22,2325.13
+2026-01-23,Affiliate,Affiliate | Growth 5,47253,1397,2708.93,65,6837.75
+2026-01-24,Paid Search,Paid Search | Growth 1,58420,937,2030.01,44,4606.08
+2026-01-24,Paid Social,Paid Social | Growth 2,45449,978,1386.16,35,2835.02
+2026-01-24,Email,Email | Growth 3,18507,428,168.0,32,3779.37
+2026-01-24,Display,Display | Growth 4,30861,714,836.79,7,686.71
+2026-01-24,Affiliate,Affiliate | Growth 5,56947,1378,2291.73,40,5190.21
+2026-01-25,Paid Search,Paid Search | Growth 1,23092,555,1316.71,27,3108.62
+2026-01-25,Paid Social,Paid Social | Growth 2,22512,433,690.06,13,1160.76
+2026-01-25,Email,Email | Growth 3,56623,1294,506.93,87,10714.96
+2026-01-25,Display,Display | Growth 4,69686,1503,1765.42,37,3168.91
+2026-01-25,Affiliate,Affiliate | Growth 5,73865,2179,3837.93,111,13185.45
+2026-01-26,Paid Search,Paid Search | Growth 1,16226,355,742.95,16,2031.74
+2026-01-26,Paid Social,Paid Social | Growth 2,40024,845,1239.77,28,2925.18
+2026-01-26,Email,Email | Growth 3,74086,1186,456.69,74,9142.98
+2026-01-26,Display,Display | Growth 4,49280,1213,1374.1,20,2383.94
+2026-01-26,Affiliate,Affiliate | Growth 5,50940,1196,2169.82,56,6921.7
+2026-01-27,Paid Search,Paid Search | Growth 1,17197,333,789.5,20,2105.17
+2026-01-27,Paid Social,Paid Social | Growth 2,39729,719,1192.52,17,1783.91
+2026-01-27,Email,Email | Growth 3,68665,1422,550.06,100,12753.62
+2026-01-27,Display,Display | Growth 4,51704,1141,1214.65,24,1904.17
+2026-01-27,Affiliate,Affiliate | Growth 5,51817,1262,2248.07,56,6177.8
+2026-01-28,Paid Search,Paid Search | Growth 1,47756,890,2083.81,47,6157.82
+2026-01-28,Paid Social,Paid Social | Growth 2,14076,328,506.11,9,1141.02
+2026-01-28,Email,Email | Growth 3,44659,853,378.47,55,4628.89
+2026-01-28,Display,Display | Growth 4,57042,1653,1796.51,22,2493.07
+2026-01-28,Affiliate,Affiliate | Growth 5,38741,888,1530.7,47,5569.46
+2026-01-29,Paid Search,Paid Search | Growth 1,71742,1215,2528.1,55,6598.71
+2026-01-29,Paid Social,Paid Social | Growth 2,71349,1571,2417.99,34,3407.65
+2026-01-29,Email,Email | Growth 3,42948,882,339.68,59,7157.36
+2026-01-29,Display,Display | Growth 4,29537,765,763.57,7,564.41
+2026-01-29,Affiliate,Affiliate | Growth 5,69037,1616,3010.79,59,7067.07
+2026-01-30,Paid Search,Paid Search | Growth 1,13997,207,493.78,11,997.31
+2026-01-30,Paid Social,Paid Social | Growth 2,65167,1539,2556.31,47,4972.13
+2026-01-30,Email,Email | Growth 3,29208,676,278.32,46,5256.29
+2026-01-30,Display,Display | Growth 4,53936,1154,1358.96,30,3722.42
+2026-01-30,Affiliate,Affiliate | Growth 5,67380,1425,2512.13,60,7552.45
+2026-01-31,Paid Search,Paid Search | Growth 1,31185,474,977.94,25,2918.81
+2026-01-31,Paid Social,Paid Social | Growth 2,38661,971,1443.75,28,2390.87
+2026-01-31,Email,Email | Growth 3,61368,1444,666.83,93,10243.16
+2026-01-31,Display,Display | Growth 4,17018,391,429.83,6,586.38
+2026-01-31,Affiliate,Affiliate | Growth 5,36730,853,1443.88,38,3894.13
+2026-02-01,Paid Search,Paid Search | Growth 1,70187,1476,3268.12,64,7590.78
+2026-02-01,Paid Social,Paid Social | Growth 2,50798,901,1336.37,27,2448.77
+2026-02-01,Email,Email | Growth 3,46427,1077,455.01,62,6813.81
+2026-02-01,Display,Display | Growth 4,32555,803,847.86,9,858.73
+2026-02-01,Affiliate,Affiliate | Growth 5,23825,761,1386.65,34,4091.1
+2026-02-02,Paid Search,Paid Search | Growth 1,22382,448,1003.21,26,2975.13
+2026-02-02,Paid Social,Paid Social | Growth 2,28257,529,867.11,15,1625.36
+2026-02-02,Email,Email | Growth 3,61021,1571,680.0,108,11414.25
+2026-02-02,Display,Display | Growth 4,68056,1795,2156.06,24,1925.24
+2026-02-02,Affiliate,Affiliate | Growth 5,38650,780,1282.0,30,3176.06
+2026-02-03,Paid Search,Paid Search | Growth 1,59164,1028,2133.33,53,4307.23
+2026-02-03,Paid Social,Paid Social | Growth 2,31368,550,802.55,18,1787.09
+2026-02-03,Email,Email | Growth 3,26595,584,226.25,38,2966.53
+2026-02-03,Display,Display | Growth 4,37423,878,963.77,8,810.33
+2026-02-03,Affiliate,Affiliate | Growth 5,45254,1060,1816.55,52,4736.89
+2026-02-04,Paid Search,Paid Search | Growth 1,58161,829,1933.61,49,4697.13
+2026-02-04,Paid Social,Paid Social | Growth 2,27334,468,719.71,15,1291.87
+2026-02-04,Email,Email | Growth 3,66813,1561,608.18,113,8870.5
+2026-02-04,Display,Display | Growth 4,66958,1742,1766.98,11,1001.53
+2026-02-04,Affiliate,Affiliate | Growth 5,23954,693,1269.9,24,1878.14
+2026-02-05,Paid Search,Paid Search | Growth 1,29050,653,1370.15,32,3974.29
+2026-02-05,Paid Social,Paid Social | Growth 2,61861,1238,2079.62,32,3538.72
+2026-02-05,Email,Email | Growth 3,65073,1616,721.23,121,14660.06
+2026-02-05,Display,Display | Growth 4,69382,1741,1806.46,36,3425.48
+2026-02-05,Affiliate,Affiliate | Growth 5,60137,1614,2816.0,71,6172.48
+2026-02-06,Paid Search,Paid Search | Growth 1,17296,255,597.63,15,1426.89
+2026-02-06,Paid Social,Paid Social | Growth 2,19914,465,666.84,14,1615.98
+2026-02-06,Email,Email | Growth 3,63416,1458,613.25,94,7352.34
+2026-02-06,Display,Display | Growth 4,65355,1862,2082.87,33,4172.99
+2026-02-06,Affiliate,Affiliate | Growth 5,13801,360,652.69,13,1205.78
+2026-02-07,Paid Search,Paid Search | Growth 1,53368,793,1711.01,42,5172.6
+2026-02-07,Paid Social,Paid Social | Growth 2,15589,306,483.38,11,1377.09
+2026-02-07,Email,Email | Growth 3,59978,1192,506.0,86,9854.87
+2026-02-07,Display,Display | Growth 4,27025,735,819.32,12,1573.25
+2026-02-07,Affiliate,Affiliate | Growth 5,21177,562,912.96,23,2440.13
+2026-02-08,Paid Search,Paid Search | Growth 1,36009,602,1244.53,32,3178.57
+2026-02-08,Paid Social,Paid Social | Growth 2,21550,445,753.42,12,1065.3
+2026-02-08,Email,Email | Growth 3,50693,967,403.69,59,7400.47
+2026-02-08,Display,Display | Growth 4,48648,1153,1329.61,5,601.4
+2026-02-08,Affiliate,Affiliate | Growth 5,33766,1009,1672.58,42,5239.12
+2026-02-09,Paid Search,Paid Search | Growth 1,60069,1032,2184.72,63,4992.72
+2026-02-09,Paid Social,Paid Social | Growth 2,56584,1401,2118.19,55,6926.09
+2026-02-09,Email,Email | Growth 3,47230,1082,464.32,81,8107.58
+2026-02-09,Display,Display | Growth 4,34300,906,1083.38,14,1240.74
+2026-02-09,Affiliate,Affiliate | Growth 5,31174,832,1387.11,38,4368.72
+2026-02-10,Paid Search,Paid Search | Growth 1,33005,434,1065.34,20,1666.84
+2026-02-10,Paid Social,Paid Social | Growth 2,38237,772,1143.5,27,2376.85
+2026-02-10,Email,Email | Growth 3,53581,1124,469.1,79,6354.71
+2026-02-10,Display,Display | Growth 4,12848,331,375.21,2,167.95
+2026-02-10,Affiliate,Affiliate | Growth 5,38708,1005,1734.75,43,5389.72
+2026-02-11,Paid Search,Paid Search | Growth 1,54071,1101,2716.24,50,4093.92
+2026-02-11,Paid Social,Paid Social | Growth 2,61052,1265,1884.07,36,2996.53
+2026-02-11,Email,Email | Growth 3,56444,1124,476.08,77,7059.04
+2026-02-11,Display,Display | Growth 4,58029,1347,1585.99,19,2236.24
+2026-02-11,Affiliate,Affiliate | Growth 5,52294,1158,2044.74,51,6105.06
+2026-02-12,Paid Search,Paid Search | Growth 1,27980,614,1503.5,38,4802.84
+2026-02-12,Paid Social,Paid Social | Growth 2,51047,1029,1705.47,28,2809.31
+2026-02-12,Email,Email | Growth 3,17502,409,163.03,31,3843.13
+2026-02-12,Display,Display | Growth 4,42884,925,1023.78,22,2006.82
+2026-02-12,Affiliate,Affiliate | Growth 5,58965,1486,2910.19,66,7918.51
+2026-02-13,Paid Search,Paid Search | Growth 1,29399,667,1509.68,36,3652.79
+2026-02-13,Paid Social,Paid Social | Growth 2,39428,796,1141.43,26,2704.77
+2026-02-13,Email,Email | Growth 3,56206,1280,543.45,83,7608.77
+2026-02-13,Display,Display | Growth 4,62507,1647,1673.63,31,2956.25
+2026-02-13,Affiliate,Affiliate | Growth 5,60505,1754,3094.34,74,6520.21
+2026-02-14,Paid Search,Paid Search | Growth 1,43748,466,1115.25,15,1549.7
+2026-02-14,Paid Social,Paid Social | Growth 2,55862,1183,1775.48,32,3087.67
+2026-02-14,Email,Email | Growth 3,19883,413,177.72,29,3504.83
+2026-02-14,Display,Display | Growth 4,55239,1343,1458.98,23,1796.87
+2026-02-14,Affiliate,Affiliate | Growth 5,22979,519,893.26,20,2054.92
+2026-02-15,Paid Search,Paid Search | Growth 1,53117,918,2120.15,48,6133.44
+2026-02-15,Paid Social,Paid Social | Growth 2,18432,322,521.68,11,1250.01
+2026-02-15,Email,Email | Growth 3,45875,1060,485.27,67,5867.24
+2026-02-15,Display,Display | Growth 4,42839,1106,1300.79,23,2352.44
+2026-02-15,Affiliate,Affiliate | Growth 5,26762,675,1253.88,32,4133.34
+2026-02-16,Paid Search,Paid Search | Growth 1,57398,1290,3040.96,66,7150.32
+2026-02-16,Paid Social,Paid Social | Growth 2,19284,391,655.39,13,1468.24
+2026-02-16,Email,Email | Growth 3,48539,979,403.63,72,6105.14
+2026-02-16,Display,Display | Growth 4,54051,1387,1573.15,30,2372.02
+2026-02-16,Affiliate,Affiliate | Growth 5,16320,373,630.82,15,1867.11
+2026-02-17,Paid Search,Paid Search | Growth 1,49615,766,1595.74,38,3248.52
+2026-02-17,Paid Social,Paid Social | Growth 2,24009,517,829.36,16,1422.98
+2026-02-17,Email,Email | Growth 3,60238,1007,461.25,60,5506.55
+2026-02-17,Display,Display | Growth 4,39000,935,991.58,22,2190.82
+2026-02-17,Affiliate,Affiliate | Growth 5,33838,920,1622.9,40,4438.09
+2026-02-18,Paid Search,Paid Search | Growth 1,45784,760,1859.09,42,4006.79
+2026-02-18,Paid Social,Paid Social | Growth 2,54379,1182,1880.54,32,2917.99
+2026-02-18,Email,Email | Growth 3,38710,799,364.03,52,6802.8
+2026-02-18,Display,Display | Growth 4,12417,291,336.91,8,821.19
+2026-02-18,Affiliate,Affiliate | Growth 5,48775,1447,2680.04,66,6066.83
+2026-02-19,Paid Search,Paid Search | Growth 1,34194,602,1278.34,29,3609.65
+2026-02-19,Paid Social,Paid Social | Growth 2,40363,742,1036.82,19,2300.25
+2026-02-19,Email,Email | Growth 3,17922,390,172.79,25,2476.58
+2026-02-19,Display,Display | Growth 4,52945,1059,1093.28,20,2016.62
+2026-02-19,Affiliate,Affiliate | Growth 5,31178,764,1507.45,34,2905.36
+2026-02-20,Paid Search,Paid Search | Growth 1,41609,793,1702.4,41,4666.89
+2026-02-20,Paid Social,Paid Social | Growth 2,33393,538,779.92,15,1617.27
+2026-02-20,Email,Email | Growth 3,16634,366,159.44,26,3420.83
+2026-02-20,Display,Display | Growth 4,12303,293,296.21,5,653.7
+2026-02-20,Affiliate,Affiliate | Growth 5,60286,1754,3132.71,82,6623.68
+2026-02-21,Paid Search,Paid Search | Growth 1,28979,442,1051.68,19,2324.58
+2026-02-21,Paid Social,Paid Social | Growth 2,43758,1017,1520.09,39,4729.73
+2026-02-21,Email,Email | Growth 3,19174,410,159.94,29,2412.49
+2026-02-21,Display,Display | Growth 4,34944,807,893.71,10,808.52
+2026-02-21,Affiliate,Affiliate | Growth 5,22062,532,1010.2,22,2490.88
+2026-02-22,Paid Search,Paid Search | Growth 1,10943,245,514.65,12,1493.8
+2026-02-22,Paid Social,Paid Social | Growth 2,23862,461,760.17,17,1688.13
+2026-02-22,Email,Email | Growth 3,50614,1276,509.92,90,9470.31
+2026-02-22,Display,Display | Growth 4,36902,1044,1118.06,8,714.02
+2026-02-22,Affiliate,Affiliate | Growth 5,47101,1226,2038.6,56,4901.11
+2026-02-23,Paid Search,Paid Search | Growth 1,18573,382,842.05,21,1793.6
+2026-02-23,Paid Social,Paid Social | Growth 2,19197,356,546.14,11,1377.8
+2026-02-23,Email,Email | Growth 3,56356,894,352.37,58,6578.82
+2026-02-23,Display,Display | Growth 4,57437,1341,1544.35,17,1831.73
+2026-02-23,Affiliate,Affiliate | Growth 5,29165,889,1448.69,37,4087.91
+2026-02-24,Paid Search,Paid Search | Growth 1,49972,661,1415.92,31,3686.74
+2026-02-24,Paid Social,Paid Social | Growth 2,15642,283,428.59,9,955.65
+2026-02-24,Email,Email | Growth 3,49881,932,396.46,62,5057.23
+2026-02-24,Display,Display | Growth 4,27888,573,680.03,11,960.14
+2026-02-24,Affiliate,Affiliate | Growth 5,10775,276,493.81,13,1670.75
+2026-02-25,Paid Search,Paid Search | Growth 1,32938,752,1721.03,34,3899.61
+2026-02-25,Paid Social,Paid Social | Growth 2,13431,318,453.38,7,705.79
+2026-02-25,Email,Email | Growth 3,35136,763,343.55,51,4971.53
+2026-02-25,Display,Display | Growth 4,18913,412,440.27,8,887.73
+2026-02-25,Affiliate,Affiliate | Growth 5,30308,773,1510.97,23,1927.39
+2026-02-26,Paid Search,Paid Search | Growth 1,20133,271,624.33,12,1488.34
+2026-02-26,Paid Social,Paid Social | Growth 2,55442,1287,2005.25,44,3536.96
+2026-02-26,Email,Email | Growth 3,45727,1065,431.55,72,7858.84
+2026-02-26,Display,Display | Growth 4,53256,1204,1451.18,14,1465.22
+2026-02-26,Affiliate,Affiliate | Growth 5,48148,976,1714.89,44,4821.37
+2026-02-27,Paid Search,Paid Search | Growth 1,32254,626,1322.08,37,4616.56
+2026-02-27,Paid Social,Paid Social | Growth 2,16412,287,432.28,8,810.42
+2026-02-27,Email,Email | Growth 3,47558,997,454.98,69,6608.83
+2026-02-27,Display,Display | Growth 4,39801,1051,1171.81,14,1590.02
+2026-02-27,Affiliate,Affiliate | Growth 5,26710,652,1137.39,28,2327.1
+2026-02-28,Paid Search,Paid Search | Growth 1,35929,603,1417.29,31,2777.14
+2026-02-28,Paid Social,Paid Social | Growth 2,46333,920,1356.82,24,3074.05
+2026-02-28,Email,Email | Growth 3,36310,857,372.1,67,8646.89
+2026-02-28,Display,Display | Growth 4,49402,1231,1375.49,22,1761.79
+2026-02-28,Affiliate,Affiliate | Growth 5,28478,855,1558.29,36,4253.29
+2026-03-01,Paid Search,Paid Search | Growth 1,17272,223,498.31,11,1325.27
+2026-03-01,Paid Social,Paid Social | Growth 2,49357,823,1372.28,33,3580.97
+2026-03-01,Email,Email | Growth 3,13027,272,120.52,16,1711.53
+2026-03-01,Display,Display | Growth 4,22732,593,712.78,8,705.05
+2026-03-01,Affiliate,Affiliate | Growth 5,52969,1384,2428.65,43,5237.06
+2026-03-02,Paid Search,Paid Search | Growth 1,37378,743,1693.28,29,3212.89
+2026-03-02,Paid Social,Paid Social | Growth 2,51763,675,1029.01,16,1934.66
+2026-03-02,Email,Email | Growth 3,29667,602,241.94,44,5509.42
+2026-03-02,Display,Display | Growth 4,13321,332,362.55,7,607.76
+2026-03-02,Affiliate,Affiliate | Growth 5,11403,280,491.57,10,801.65
+2026-03-03,Paid Search,Paid Search | Growth 1,36640,686,1455.31,35,3086.22
+2026-03-03,Paid Social,Paid Social | Growth 2,31219,477,679.73,16,1597.91
+2026-03-03,Email,Email | Growth 3,20461,545,209.71,40,5002.24
+2026-03-03,Display,Display | Growth 4,46973,1102,1194.99,22,1758.65
+2026-03-03,Affiliate,Affiliate | Growth 5,19547,457,898.07,20,2322.26
+2026-03-04,Paid Search,Paid Search | Growth 1,34418,698,1697.08,35,4498.8
+2026-03-04,Paid Social,Paid Social | Growth 2,44694,933,1542.96,31,3313.42
+2026-03-04,Email,Email | Growth 3,48118,997,424.39,69,7040.13
+2026-03-04,Display,Display | Growth 4,54979,1081,1144.07,17,1588.59
+2026-03-04,Affiliate,Affiliate | Growth 5,13094,303,501.14,15,1743.35
+2026-03-05,Paid Search,Paid Search | Growth 1,34622,694,1668.35,30,2545.64
+2026-03-05,Paid Social,Paid Social | Growth 2,47675,996,1557.9,31,3922.79
+2026-03-05,Email,Email | Growth 3,19944,499,208.86,34,3361.32
+2026-03-05,Display,Display | Growth 4,54073,1060,1140.7,25,2054.54
+2026-03-05,Affiliate,Affiliate | Growth 5,35859,850,1661.79,43,3435.68
+2026-03-06,Paid Search,Paid Search | Growth 1,45352,868,1838.09,53,4759.93
+2026-03-06,Paid Social,Paid Social | Growth 2,27489,589,1000.08,21,1693.7
+2026-03-06,Email,Email | Growth 3,33449,718,275.22,48,5217.73
+2026-03-06,Display,Display | Growth 4,26624,682,769.1,14,1697.24
+2026-03-06,Affiliate,Affiliate | Growth 5,51327,1620,3128.36,81,7839.72
+2026-03-07,Paid Search,Paid Search | Growth 1,15253,359,797.71,20,1968.57
+2026-03-07,Paid Social,Paid Social | Growth 2,14280,277,432.83,9,857.88
+2026-03-07,Email,Email | Growth 3,18560,366,151.71,27,3158.54
+2026-03-07,Display,Display | Growth 4,39626,1024,1224.77,13,1089.33
+2026-03-07,Affiliate,Affiliate | Growth 5,36726,976,1759.68,40,5268.8
+2026-03-08,Paid Search,Paid Search | Growth 1,32634,485,1086.44,23,1877.0
+2026-03-08,Paid Social,Paid Social | Growth 2,43283,1021,1626.1,33,4322.83
+2026-03-08,Email,Email | Growth 3,36929,952,431.57,64,5200.5
+2026-03-08,Display,Display | Growth 4,46310,1099,1277.02,27,3036.11
+2026-03-08,Affiliate,Affiliate | Growth 5,47262,1500,2770.78,79,8988.35
+2026-03-09,Paid Search,Paid Search | Growth 1,45333,733,1606.67,39,4752.33
+2026-03-09,Paid Social,Paid Social | Growth 2,40541,814,1321.4,19,1703.1
+2026-03-09,Email,Email | Growth 3,37206,828,326.8,58,6864.45
+2026-03-09,Display,Display | Growth 4,43851,1031,1082.52,29,3759.17
+2026-03-09,Affiliate,Affiliate | Growth 5,46434,1405,2423.45,65,8168.72
+2026-03-10,Paid Search,Paid Search | Growth 1,17226,324,759.35,15,1459.72
+2026-03-10,Paid Social,Paid Social | Growth 2,45867,954,1411.69,26,2206.7
+2026-03-10,Email,Email | Growth 3,31882,651,284.63,45,4679.13
+2026-03-10,Display,Display | Growth 4,21109,445,520.35,5,611.55
+2026-03-10,Affiliate,Affiliate | Growth 5,45625,1115,1951.13,50,5162.21
+2026-03-11,Paid Search,Paid Search | Growth 1,25853,329,777.53,20,1854.63
+2026-03-11,Paid Social,Paid Social | Growth 2,28064,566,866.57,20,1958.81
+2026-03-11,Email,Email | Growth 3,51148,1152,525.45,89,10032.25
+2026-03-11,Display,Display | Growth 4,20981,402,486.32,2,252.1
+2026-03-11,Affiliate,Affiliate | Growth 5,48044,1198,2139.55,59,4652.36
+2026-03-12,Paid Search,Paid Search | Growth 1,51707,654,1469.83,35,3803.84
+2026-03-12,Paid Social,Paid Social | Growth 2,45095,770,1100.09,20,2416.45
+2026-03-12,Email,Email | Growth 3,35469,630,290.79,49,6176.67
+2026-03-12,Display,Display | Growth 4,17618,433,454.21,10,1286.95
+2026-03-12,Affiliate,Affiliate | Growth 5,24635,530,964.88,24,2092.06
+2026-03-13,Paid Search,Paid Search | Growth 1,20597,333,816.58,16,1968.68
+2026-03-13,Paid Social,Paid Social | Growth 2,19298,355,516.35,12,1462.17
+2026-03-13,Email,Email | Growth 3,55183,1159,451.74,77,9392.58
+2026-03-13,Display,Display | Growth 4,22480,486,510.67,5,461.44
+2026-03-13,Affiliate,Affiliate | Growth 5,10608,233,398.68,9,1077.12
+2026-03-14,Paid Search,Paid Search | Growth 1,30212,542,1301.24,24,1877.58
+2026-03-14,Paid Social,Paid Social | Growth 2,36750,531,747.11,19,2014.41
+2026-03-14,Email,Email | Growth 3,36712,858,330.74,60,7100.53
+2026-03-14,Display,Display | Growth 4,17613,464,479.32,7,727.22
+2026-03-14,Affiliate,Affiliate | Growth 5,27523,618,1144.05,24,3145.95
+2026-03-15,Paid Search,Paid Search | Growth 1,18121,340,829.77,20,2348.2
+2026-03-15,Paid Social,Paid Social | Growth 2,29564,587,836.66,21,1865.44
+2026-03-15,Email,Email | Growth 3,18535,470,189.09,33,4191.35
+2026-03-15,Display,Display | Growth 4,19073,439,460.3,7,642.29
+2026-03-15,Affiliate,Affiliate | Growth 5,23254,565,997.08,33,4082.77
+2026-03-16,Paid Search,Paid Search | Growth 1,16860,317,646.93,17,1912.83
+2026-03-16,Paid Social,Paid Social | Growth 2,30780,706,1185.65,25,3095.31
+2026-03-16,Email,Email | Growth 3,47079,1222,467.1,93,8789.73
+2026-03-16,Display,Display | Growth 4,15177,369,375.72,7,900.76
+2026-03-16,Affiliate,Affiliate | Growth 5,39430,851,1513.79,37,3939.86
+2026-03-17,Paid Search,Paid Search | Growth 1,56918,1096,2588.98,54,4555.63
+2026-03-17,Paid Social,Paid Social | Growth 2,45648,742,1150.76,22,2408.18
+2026-03-17,Email,Email | Growth 3,50955,1032,469.26,79,9304.01
+2026-03-17,Display,Display | Growth 4,29212,672,742.61,6,725.66
+2026-03-17,Affiliate,Affiliate | Growth 5,31971,891,1737.83,49,4753.53
+2026-03-18,Paid Search,Paid Search | Growth 1,56254,998,2233.79,57,4734.74
+2026-03-18,Paid Social,Paid Social | Growth 2,39040,780,1156.78,21,2072.08
+2026-03-18,Email,Email | Growth 3,30272,545,246.46,39,4664.03
+2026-03-18,Display,Display | Growth 4,20562,544,617.37,7,555.24
+2026-03-18,Affiliate,Affiliate | Growth 5,26693,593,1112.64,24,2514.3
+2026-03-19,Paid Search,Paid Search | Growth 1,33501,656,1583.78,34,3379.86
+2026-03-19,Paid Social,Paid Social | Growth 2,13463,298,420.41,6,748.78
+2026-03-19,Email,Email | Growth 3,21498,482,190.94,35,4202.82
+2026-03-19,Display,Display | Growth 4,46491,1391,1447.7,26,3373.76
+2026-03-19,Affiliate,Affiliate | Growth 5,31981,842,1589.56,38,3941.03
+2026-03-20,Paid Search,Paid Search | Growth 1,45182,762,1762.66,43,5416.07
+2026-03-20,Paid Social,Paid Social | Growth 2,51319,734,1155.59,22,2871.15
+2026-03-20,Email,Email | Growth 3,50090,1117,508.73,76,6622.13
+2026-03-20,Display,Display | Growth 4,24963,664,674.91,9,1183.05
+2026-03-20,Affiliate,Affiliate | Growth 5,21141,609,1015.64,23,2514.66
+2026-03-21,Paid Search,Paid Search | Growth 1,15172,274,663.62,14,1486.73
+2026-03-21,Paid Social,Paid Social | Growth 2,48757,799,1225.42,28,2891.09
+2026-03-21,Email,Email | Growth 3,14353,286,114.37,19,1734.76
+2026-03-21,Display,Display | Growth 4,19297,487,517.51,10,1242.46
+2026-03-21,Affiliate,Affiliate | Growth 5,53972,1445,2500.95,70,8064.05
+2026-03-22,Paid Search,Paid Search | Growth 1,14966,246,530.81,12,1123.81
+2026-03-22,Paid Social,Paid Social | Growth 2,27832,675,1069.34,17,1450.0
+2026-03-22,Email,Email | Growth 3,38415,732,318.19,49,4017.99
+2026-03-22,Display,Display | Growth 4,48108,1137,1147.32,25,2545.3
+2026-03-22,Affiliate,Affiliate | Growth 5,33127,1093,1863.94,46,4943.76
+2026-03-23,Paid Search,Paid Search | Growth 1,13102,193,434.18,11,1409.21
+2026-03-23,Paid Social,Paid Social | Growth 2,49059,815,1270.49,20,2356.52
+2026-03-23,Email,Email | Growth 3,17221,382,159.85,25,2616.23
+2026-03-23,Display,Display | Growth 4,14828,400,480.67,4,351.07
+2026-03-23,Affiliate,Affiliate | Growth 5,32432,708,1147.1,32,3825.25
+2026-03-24,Paid Search,Paid Search | Growth 1,22272,297,605.72,14,1208.64
+2026-03-24,Paid Social,Paid Social | Growth 2,16677,315,500.62,10,1126.44
+2026-03-24,Email,Email | Growth 3,58654,1230,543.43,75,9518.46
+2026-03-24,Display,Display | Growth 4,58824,1417,1667.72,11,991.02
+2026-03-24,Affiliate,Affiliate | Growth 5,36505,974,1665.69,43,4706.44
+2026-03-25,Paid Search,Paid Search | Growth 1,49621,1008,2280.14,51,6346.36
+2026-03-25,Paid Social,Paid Social | Growth 2,61946,1358,1980.23,46,5656.77
+2026-03-25,Email,Email | Growth 3,22914,553,254.82,36,4569.47
+2026-03-25,Display,Display | Growth 4,26892,695,729.2,8,860.43
+2026-03-25,Affiliate,Affiliate | Growth 5,15588,408,754.47,17,2013.74
+2026-03-26,Paid Search,Paid Search | Growth 1,40405,636,1382.54,33,2910.29
+2026-03-26,Paid Social,Paid Social | Growth 2,38949,651,954.13,20,2158.3
+2026-03-26,Email,Email | Growth 3,55277,1162,470.12,78,8846.54
+2026-03-26,Display,Display | Growth 4,57395,1473,1476.07,21,1662.63
+2026-03-26,Affiliate,Affiliate | Growth 5,25738,736,1233.49,27,2754.36
+2026-03-27,Paid Search,Paid Search | Growth 1,46765,1006,2400.56,53,4165.53
+2026-03-27,Paid Social,Paid Social | Growth 2,34726,676,1132.44,19,1635.94
+2026-03-27,Email,Email | Growth 3,58310,1200,526.66,78,10098.66
+2026-03-27,Display,Display | Growth 4,22269,432,456.22,11,1071.64
+2026-03-27,Affiliate,Affiliate | Growth 5,50166,1395,2436.78,58,4581.75
+2026-03-28,Paid Search,Paid Search | Growth 1,23647,306,708.33,14,1679.15
+2026-03-28,Paid Social,Paid Social | Growth 2,39258,838,1195.71,22,2432.85
+2026-03-28,Email,Email | Growth 3,54389,903,344.56,61,6256.42
+2026-03-28,Display,Display | Growth 4,20391,466,545.86,7,622.11
+2026-03-28,Affiliate,Affiliate | Growth 5,33587,923,1501.19,43,5564.38
+2026-03-29,Paid Search,Paid Search | Growth 1,39005,716,1762.5,38,4955.9
+2026-03-29,Paid Social,Paid Social | Growth 2,12642,268,380.35,4,444.59
+2026-03-29,Email,Email | Growth 3,61748,1263,538.08,87,10261.44
+2026-03-29,Display,Display | Growth 4,44597,948,1090.72,7,724.59
+2026-03-29,Affiliate,Affiliate | Growth 5,50323,1158,2280.11,45,4406.64
+2026-03-30,Paid Search,Paid Search | Growth 1,39453,782,1660.82,39,5027.05
+2026-03-30,Paid Social,Paid Social | Growth 2,40054,665,1104.87,20,2479.86
+2026-03-30,Email,Email | Growth 3,51473,1045,449.32,67,6159.06
+2026-03-30,Display,Display | Growth 4,17224,319,326.38,2,228.81
+2026-03-30,Affiliate,Affiliate | Growth 5,49265,1168,1922.12,63,7478.33
+2026-03-31,Paid Search,Paid Search | Growth 1,19855,269,647.1,14,1729.11
+2026-03-31,Paid Social,Paid Social | Growth 2,27700,616,1041.3,18,1516.65
+2026-03-31,Email,Email | Growth 3,31377,640,249.53,44,5065.58
+2026-03-31,Display,Display | Growth 4,60189,1517,1597.48,26,2647.27
+2026-03-31,Affiliate,Affiliate | Growth 5,49626,1261,2169.76,56,6225.9
+2026-04-01,Paid Search,Paid Search | Growth 1,35055,513,1189.19,21,1653.62
+2026-04-01,Paid Social,Paid Social | Growth 2,37129,787,1194.01,22,2164.87
+2026-04-01,Email,Email | Growth 3,25970,554,237.03,38,4021.05
+2026-04-01,Display,Display | Growth 4,53774,1182,1196.26,23,2964.47
+2026-04-01,Affiliate,Affiliate | Growth 5,31252,830,1524.29,36,3361.67
+2026-04-02,Paid Search,Paid Search | Growth 1,55043,978,2389.37,61,4897.49
+2026-04-02,Paid Social,Paid Social | Growth 2,56031,1027,1606.81,33,3173.26
+2026-04-02,Email,Email | Growth 3,17588,382,158.92,29,2769.23
+2026-04-02,Display,Display | Growth 4,67088,1398,1684.83,29,2467.02
+2026-04-02,Affiliate,Affiliate | Growth 5,23976,718,1231.87,31,2569.83
+2026-04-03,Paid Search,Paid Search | Growth 1,15519,301,735.51,15,1956.62
+2026-04-03,Paid Social,Paid Social | Growth 2,66977,1327,2204.75,31,2885.86
+2026-04-03,Email,Email | Growth 3,27075,419,172.1,28,3660.51
+2026-04-03,Display,Display | Growth 4,25286,648,645.95,12,1065.72
+2026-04-03,Affiliate,Affiliate | Growth 5,23038,572,963.98,22,2029.01
+2026-04-04,Paid Search,Paid Search | Growth 1,41278,811,1903.85,39,3802.9
+2026-04-04,Paid Social,Paid Social | Growth 2,32758,573,900.93,19,2405.49
+2026-04-04,Email,Email | Growth 3,36924,883,370.46,67,6088.77
+2026-04-04,Display,Display | Growth 4,32050,798,931.69,12,1329.03
+2026-04-04,Affiliate,Affiliate | Growth 5,21257,494,976.84,25,2169.86
+2026-04-05,Paid Search,Paid Search | Growth 1,53235,1008,2283.08,51,5666.5
+2026-04-05,Paid Social,Paid Social | Growth 2,32624,695,1026.53,20,1676.91
+2026-04-05,Email,Email | Growth 3,13668,233,93.43,16,1414.7
+2026-04-05,Display,Display | Growth 4,64719,1561,1661.81,20,1656.91
+2026-04-05,Affiliate,Affiliate | Growth 5,34382,927,1569.19,41,5391.65
+2026-04-06,Paid Search,Paid Search | Growth 1,33106,588,1331.42,28,3354.2
+2026-04-06,Paid Social,Paid Social | Growth 2,66196,1356,2246.52,42,4261.1
+2026-04-06,Email,Email | Growth 3,19960,478,193.07,32,2659.02
+2026-04-06,Display,Display | Growth 4,56931,1586,1838.84,14,1588.11
+2026-04-06,Affiliate,Affiliate | Growth 5,20624,521,993.92,26,3231.03
+2026-04-07,Paid Search,Paid Search | Growth 1,15057,240,515.8,12,963.51
+2026-04-07,Paid Social,Paid Social | Growth 2,51174,1048,1589.55,31,3890.14
+2026-04-07,Email,Email | Growth 3,38981,868,393.27,64,6124.9
+2026-04-07,Display,Display | Growth 4,55863,1227,1284.21,21,1810.14
+2026-04-07,Affiliate,Affiliate | Growth 5,42118,1327,2420.03,61,7471.97
+2026-04-08,Paid Search,Paid Search | Growth 1,69370,1654,3933.42,88,10846.82
+2026-04-08,Paid Social,Paid Social | Growth 2,28129,537,836.75,18,2199.32
+2026-04-08,Email,Email | Growth 3,30842,671,306.03,56,6073.12
+2026-04-08,Display,Display | Growth 4,47193,1047,1050.09,13,1586.76
+2026-04-08,Affiliate,Affiliate | Growth 5,13895,365,625.27,17,1434.95
+2026-04-09,Paid Search,Paid Search | Growth 1,17234,263,638.47,14,1336.39
+2026-04-09,Paid Social,Paid Social | Growth 2,20348,441,675.71,12,1003.49
+2026-04-09,Email,Email | Growth 3,47733,1205,504.32,89,7363.77
+2026-04-09,Display,Display | Growth 4,65947,1300,1557.98,19,1846.4
+2026-04-09,Affiliate,Affiliate | Growth 5,19962,465,822.97,17,2150.71
+2026-04-10,Paid Search,Paid Search | Growth 1,64062,1230,2527.92,67,7591.2
+2026-04-10,Paid Social,Paid Social | Growth 2,28314,716,1144.31,15,1939.38
+2026-04-10,Email,Email | Growth 3,65818,1450,564.72,99,9691.17
+2026-04-10,Display,Display | Growth 4,57543,1460,1540.75,19,1860.47
+2026-04-10,Affiliate,Affiliate | Growth 5,45435,1200,2029.09,51,5704.63
+2026-04-11,Paid Search,Paid Search | Growth 1,28558,498,1085.85,24,2872.33
+2026-04-11,Paid Social,Paid Social | Growth 2,14443,310,525.3,9,1144.16
+2026-04-11,Email,Email | Growth 3,35940,830,317.83,57,6595.42
+2026-04-11,Display,Display | Growth 4,45426,1236,1248.87,16,1357.35
+2026-04-11,Affiliate,Affiliate | Growth 5,72032,1874,3378.38,76,9495.86
+2026-04-12,Paid Search,Paid Search | Growth 1,49228,791,1870.36,37,4622.37
+2026-04-12,Paid Social,Paid Social | Growth 2,51065,1051,1647.36,35,4356.05
+2026-04-12,Email,Email | Growth 3,58324,1353,532.81,87,10092.35
+2026-04-12,Display,Display | Growth 4,52226,1132,1143.99,20,2385.35
+2026-04-12,Affiliate,Affiliate | Growth 5,18488,466,917.99,18,1997.43
+2026-04-13,Paid Search,Paid Search | Growth 1,25567,520,1123.0,25,2933.45
+2026-04-13,Paid Social,Paid Social | Growth 2,50580,1004,1627.63,25,2971.28
+2026-04-13,Email,Email | Growth 3,16172,383,160.41,29,2770.39
+2026-04-13,Display,Display | Growth 4,60764,1495,1676.79,31,4083.65
+2026-04-13,Affiliate,Affiliate | Growth 5,44878,1078,1895.65,46,4462.67
+2026-04-14,Paid Search,Paid Search | Growth 1,22547,440,1042.29,18,2297.51
+2026-04-14,Paid Social,Paid Social | Growth 2,30957,651,921.66,22,1811.37
+2026-04-14,Email,Email | Growth 3,31289,448,177.21,36,3923.16
+2026-04-14,Display,Display | Growth 4,29466,561,627.03,10,1226.45
+2026-04-14,Affiliate,Affiliate | Growth 5,32134,872,1629.17,41,4016.23
+2026-04-15,Paid Search,Paid Search | Growth 1,22065,450,925.25,24,1961.6
+2026-04-15,Paid Social,Paid Social | Growth 2,44941,850,1376.46,30,3737.33
+2026-04-15,Email,Email | Growth 3,57693,1161,447.53,80,6483.17
+2026-04-15,Display,Display | Growth 4,46579,796,884.05,15,1814.38
+2026-04-15,Affiliate,Affiliate | Growth 5,65295,2013,3623.88,101,8696.81
+2026-04-16,Paid Search,Paid Search | Growth 1,48420,905,2027.15,47,5354.31
+2026-04-16,Paid Social,Paid Social | Growth 2,64097,1340,1978.68,44,4303.0
+2026-04-16,Email,Email | Growth 3,34940,805,326.39,61,5584.31
+2026-04-16,Display,Display | Growth 4,45345,818,836.8,5,552.57
+2026-04-16,Affiliate,Affiliate | Growth 5,48553,1383,2662.5,50,4306.62
+2026-04-17,Paid Search,Paid Search | Growth 1,21889,392,802.13,20,2626.16
+2026-04-17,Paid Social,Paid Social | Growth 2,30140,681,965.17,26,3089.53
+2026-04-17,Email,Email | Growth 3,16486,278,105.34,20,2630.54
+2026-04-17,Display,Display | Growth 4,72779,1620,1647.97,35,3857.28
+2026-04-17,Affiliate,Affiliate | Growth 5,29415,810,1531.8,36,4374.42
+2026-04-18,Paid Search,Paid Search | Growth 1,26171,480,1036.24,27,3464.77
+2026-04-18,Paid Social,Paid Social | Growth 2,28834,689,1169.32,20,2140.43
+2026-04-18,Email,Email | Growth 3,69682,1790,712.21,123,10041.5
+2026-04-18,Display,Display | Growth 4,43434,1128,1147.45,18,2147.89
+2026-04-18,Affiliate,Affiliate | Growth 5,64783,1626,3058.92,75,8651.98
+2026-04-19,Paid Search,Paid Search | Growth 1,19701,356,842.23,18,2102.24
+2026-04-19,Paid Social,Paid Social | Growth 2,67370,1260,2030.06,35,3840.42
+2026-04-19,Email,Email | Growth 3,49512,1172,486.05,82,10813.67
+2026-04-19,Display,Display | Growth 4,44168,876,971.2,11,1197.51
+2026-04-19,Affiliate,Affiliate | Growth 5,23567,586,1034.61,23,2520.81
+2026-04-20,Paid Search,Paid Search | Growth 1,34843,712,1647.35,34,3799.06
+2026-04-20,Paid Social,Paid Social | Growth 2,53863,1154,1826.69,26,2411.51
+2026-04-20,Email,Email | Growth 3,65256,1048,455.92,69,7588.82
+2026-04-20,Display,Display | Growth 4,45944,907,1044.4,21,2310.98
+2026-04-20,Affiliate,Affiliate | Growth 5,72360,1767,3146.41,57,6672.38
+2026-04-21,Paid Search,Paid Search | Growth 1,49825,861,1886.2,42,3600.34
+2026-04-21,Paid Social,Paid Social | Growth 2,36691,927,1564.48,28,2539.08
+2026-04-21,Email,Email | Growth 3,25555,464,188.58,30,2961.02
+2026-04-21,Display,Display | Growth 4,64753,1398,1418.1,13,1687.29
+2026-04-21,Affiliate,Affiliate | Growth 5,60861,1624,2660.66,70,8800.26
+2026-04-22,Paid Search,Paid Search | Growth 1,53268,829,1757.72,46,4826.52
+2026-04-22,Paid Social,Paid Social | Growth 2,45560,868,1394.65,30,3683.22
+2026-04-22,Email,Email | Growth 3,57377,1204,550.22,80,8540.03
+2026-04-22,Display,Display | Growth 4,30652,742,810.09,11,928.95
+2026-04-22,Affiliate,Affiliate | Growth 5,29247,668,1283.36,28,2526.77
+2026-04-23,Paid Search,Paid Search | Growth 1,19635,318,674.74,15,1626.29
+2026-04-23,Paid Social,Paid Social | Growth 2,62860,1259,2112.33,36,4583.72
+2026-04-23,Email,Email | Growth 3,36122,847,379.15,60,6689.28
+2026-04-23,Display,Display | Growth 4,51213,1326,1317.55,35,3836.79
+2026-04-23,Affiliate,Affiliate | Growth 5,52597,1396,2451.13,60,6331.54
+2026-04-24,Paid Search,Paid Search | Growth 1,32896,661,1439.57,34,4432.79
+2026-04-24,Paid Social,Paid Social | Growth 2,44471,811,1211.71,22,2361.45
+2026-04-24,Email,Email | Growth 3,28421,616,282.0,42,4847.21
+2026-04-24,Display,Display | Growth 4,43991,1116,1169.26,25,1991.84
+2026-04-24,Affiliate,Affiliate | Growth 5,63181,1787,3375.33,81,8959.65
+2026-04-25,Paid Search,Paid Search | Growth 1,51015,879,1796.29,53,6008.6
+2026-04-25,Paid Social,Paid Social | Growth 2,18542,376,589.51,11,1349.1
+2026-04-25,Email,Email | Growth 3,73854,1727,742.74,120,14926.1
+2026-04-25,Display,Display | Growth 4,69837,1770,1762.43,15,1232.16
+2026-04-25,Affiliate,Affiliate | Growth 5,21075,583,945.28,24,2305.33
+2026-04-26,Paid Search,Paid Search | Growth 1,25956,541,1193.48,28,3534.41
+2026-04-26,Paid Social,Paid Social | Growth 2,23630,462,662.31,12,1527.83
+2026-04-26,Email,Email | Growth 3,43505,1023,467.69,75,7515.37
+2026-04-26,Display,Display | Growth 4,18977,440,479.81,7,557.94
+2026-04-26,Affiliate,Affiliate | Growth 5,19767,613,1044.38,28,2715.05
+2026-04-27,Paid Search,Paid Search | Growth 1,22220,393,940.71,16,1915.78
+2026-04-27,Paid Social,Paid Social | Growth 2,18749,276,401.92,10,1224.46
+2026-04-27,Email,Email | Growth 3,29835,683,308.52,53,4787.5
+2026-04-27,Display,Display | Growth 4,48612,1052,1139.26,21,2026.51
+2026-04-27,Affiliate,Affiliate | Growth 5,69452,1887,3220.87,89,9328.49
+2026-04-28,Paid Search,Paid Search | Growth 1,63236,1126,2544.13,53,5463.12
+2026-04-28,Paid Social,Paid Social | Growth 2,66486,1540,2541.17,40,4667.91
+2026-04-28,Email,Email | Growth 3,62810,1435,646.45,109,13691.2
+2026-04-28,Display,Display | Growth 4,58861,1620,1888.47,34,4205.89
+2026-04-28,Affiliate,Affiliate | Growth 5,17511,475,908.68,17,1741.73
+2026-04-29,Paid Search,Paid Search | Growth 1,72375,1526,3361.0,64,5358.14
+2026-04-29,Paid Social,Paid Social | Growth 2,58699,1381,2096.26,44,4016.45
+2026-04-29,Email,Email | Growth 3,26836,530,236.21,37,3026.09
+2026-04-29,Display,Display | Growth 4,57301,1136,1278.16,17,1691.96
+2026-04-29,Affiliate,Affiliate | Growth 5,47551,1015,1856.96,44,4553.82
+2026-04-30,Paid Search,Paid Search | Growth 1,59602,1319,2873.6,64,7942.22
+2026-04-30,Paid Social,Paid Social | Growth 2,61600,1264,1991.6,38,4480.78
+2026-04-30,Email,Email | Growth 3,34600,690,275.61,49,6332.12
+2026-04-30,Display,Display | Growth 4,27441,654,773.46,15,1878.63
+2026-04-30,Affiliate,Affiliate | Growth 5,23922,694,1132.31,29,3625.57
+2026-05-01,Paid Search,Paid Search | Growth 1,22987,380,860.6,19,2315.42
+2026-05-01,Paid Social,Paid Social | Growth 2,46060,1087,1817.11,42,3662.45
+2026-05-01,Email,Email | Growth 3,54849,1246,572.72,81,7410.06
+2026-05-01,Display,Display | Growth 4,61747,1680,1746.88,30,3945.21
+2026-05-01,Affiliate,Affiliate | Growth 5,21442,571,1039.41,24,2918.45
+2026-05-02,Paid Search,Paid Search | Growth 1,27819,452,949.46,20,2407.49
+2026-05-02,Paid Social,Paid Social | Growth 2,33845,686,1040.64,20,1562.92
+2026-05-02,Email,Email | Growth 3,54342,1289,523.42,88,9050.1
+2026-05-02,Display,Display | Growth 4,30557,715,791.16,18,1963.19
+2026-05-02,Affiliate,Affiliate | Growth 5,70767,1920,3231.34,82,7992.58
+2026-05-03,Paid Search,Paid Search | Growth 1,18449,300,635.35,15,1572.59
+2026-05-03,Paid Social,Paid Social | Growth 2,70239,1630,2639.69,40,3294.5
+2026-05-03,Email,Email | Growth 3,14974,327,145.51,25,2892.88
+2026-05-03,Display,Display | Growth 4,43426,1058,1199.36,14,1167.99
+2026-05-03,Affiliate,Affiliate | Growth 5,52000,1207,1986.82,60,6122.66
+2026-05-04,Paid Search,Paid Search | Growth 1,18045,342,845.06,18,2181.13
+2026-05-04,Paid Social,Paid Social | Growth 2,51647,1026,1446.82,31,3011.81
+2026-05-04,Email,Email | Growth 3,50540,1120,447.8,80,6745.21
+2026-05-04,Display,Display | Growth 4,50114,1066,1204.91,26,2332.15
+2026-05-04,Affiliate,Affiliate | Growth 5,56597,1388,2517.97,54,5335.87
+2026-05-05,Paid Search,Paid Search | Growth 1,52144,1178,2425.28,54,7094.31
+2026-05-05,Paid Social,Paid Social | Growth 2,58744,1106,1757.76,32,3670.15
+2026-05-05,Email,Email | Growth 3,60930,1304,602.25,101,8212.35
+2026-05-05,Display,Display | Growth 4,38475,843,879.96,19,2232.04
+2026-05-05,Affiliate,Affiliate | Growth 5,46692,1336,2244.04,57,7133.83
+2026-05-06,Paid Search,Paid Search | Growth 1,24439,463,943.47,20,1865.14
+2026-05-06,Paid Social,Paid Social | Growth 2,51768,1175,1797.43,40,3741.67
+2026-05-06,Email,Email | Growth 3,50723,1226,561.87,77,9079.07
+2026-05-06,Display,Display | Growth 4,50960,1336,1387.3,19,2237.5
+2026-05-06,Affiliate,Affiliate | Growth 5,20021,561,1002.29,27,3103.05
+2026-05-07,Paid Search,Paid Search | Growth 1,24996,434,1005.76,21,2059.52
+2026-05-07,Paid Social,Paid Social | Growth 2,46701,879,1344.19,22,2007.48
+2026-05-07,Email,Email | Growth 3,15168,308,131.63,23,1873.75
+2026-05-07,Display,Display | Growth 4,16827,404,433.76,6,732.07
+2026-05-07,Affiliate,Affiliate | Growth 5,55411,1645,3113.81,65,7389.65
+2026-05-08,Paid Search,Paid Search | Growth 1,65350,1286,2843.98,65,6185.21
+2026-05-08,Paid Social,Paid Social | Growth 2,36334,668,1017.77,23,2303.77
+2026-05-08,Email,Email | Growth 3,48462,962,366.56,76,7806.55
+2026-05-08,Display,Display | Growth 4,43249,1068,1115.95,16,1435.31
+2026-05-08,Affiliate,Affiliate | Growth 5,19092,476,861.78,20,1734.82
+2026-05-09,Paid Search,Paid Search | Growth 1,27384,392,890.76,21,2259.88
+2026-05-09,Paid Social,Paid Social | Growth 2,30466,632,1066.07,16,1357.61
+2026-05-09,Email,Email | Growth 3,24500,531,244.49,42,4660.14
+2026-05-09,Display,Display | Growth 4,42116,914,1100.81,20,2232.92
+2026-05-09,Affiliate,Affiliate | Growth 5,66310,1805,3173.59,84,7228.9
+2026-05-10,Paid Search,Paid Search | Growth 1,35378,643,1489.8,36,2919.98
+2026-05-10,Paid Social,Paid Social | Growth 2,66192,1444,2268.56,37,3184.07
+2026-05-10,Email,Email | Growth 3,40205,963,400.92,67,6109.22
+2026-05-10,Display,Display | Growth 4,41106,1127,1124.28,15,1979.51
+2026-05-10,Affiliate,Affiliate | Growth 5,42256,1111,2069.45,43,4723.49
+2026-05-11,Paid Search,Paid Search | Growth 1,12521,245,560.97,16,1850.45
+2026-05-11,Paid Social,Paid Social | Growth 2,39660,843,1323.15,26,2964.23
+2026-05-11,Email,Email | Growth 3,43937,764,309.43,50,4560.49
+2026-05-11,Display,Display | Growth 4,47271,869,902.84,13,1132.39
+2026-05-11,Affiliate,Affiliate | Growth 5,12719,343,607.31,16,1937.78
+2026-05-12,Paid Search,Paid Search | Growth 1,13106,235,492.12,12,1031.87
+2026-05-12,Paid Social,Paid Social | Growth 2,62721,1192,1854.21,32,2767.34
+2026-05-12,Email,Email | Growth 3,39770,809,371.71,52,5718.84
+2026-05-12,Display,Display | Growth 4,12617,305,338.38,6,559.84
+2026-05-12,Affiliate,Affiliate | Growth 5,20409,582,1041.13,24,2038.12
+2026-05-13,Paid Search,Paid Search | Growth 1,41934,874,1968.75,40,4532.44
+2026-05-13,Paid Social,Paid Social | Growth 2,47500,1174,1956.21,23,2139.55
+2026-05-13,Email,Email | Growth 3,49070,1318,565.32,105,9558.13
+2026-05-13,Display,Display | Growth 4,37931,841,862.26,9,1086.36
+2026-05-13,Affiliate,Affiliate | Growth 5,15045,365,631.97,17,1842.84
+2026-05-14,Paid Search,Paid Search | Growth 1,14315,246,521.41,13,1082.85
+2026-05-14,Paid Social,Paid Social | Growth 2,36250,820,1294.92,14,1655.73
+2026-05-14,Email,Email | Growth 3,15355,322,137.67,25,2057.33
+2026-05-14,Display,Display | Growth 4,16115,387,408.07,6,714.91
+2026-05-14,Affiliate,Affiliate | Growth 5,35002,947,1775.83,47,3898.38
+2026-05-15,Paid Search,Paid Search | Growth 1,47413,942,2007.03,47,5550.04
+2026-05-15,Paid Social,Paid Social | Growth 2,42001,733,1093.92,23,2125.53
+2026-05-15,Email,Email | Growth 3,35928,965,413.6,68,8204.53
+2026-05-15,Display,Display | Growth 4,30992,746,776.3,18,2090.33
+2026-05-15,Affiliate,Affiliate | Growth 5,14915,463,750.89,22,2471.02
+2026-05-16,Paid Search,Paid Search | Growth 1,57036,943,2234.09,50,5923.69
+2026-05-16,Paid Social,Paid Social | Growth 2,30749,511,785.87,15,1914.12
+2026-05-16,Email,Email | Growth 3,51522,1121,432.92,78,9381.31
+2026-05-16,Display,Display | Growth 4,24100,498,547.31,12,1034.28
+2026-05-16,Affiliate,Affiliate | Growth 5,54291,1441,2644.52,68,6201.72
+2026-05-17,Paid Search,Paid Search | Growth 1,22184,396,868.53,19,1902.35
+2026-05-17,Paid Social,Paid Social | Growth 2,44050,1137,1744.18,33,4291.87
+2026-05-17,Email,Email | Growth 3,20495,486,213.25,30,3809.03
+2026-05-17,Display,Display | Growth 4,44380,846,950.85,14,1259.8
+2026-05-17,Affiliate,Affiliate | Growth 5,28302,902,1675.33,37,4406.38
+2026-05-18,Paid Search,Paid Search | Growth 1,38043,630,1404.35,36,4594.71
+2026-05-18,Paid Social,Paid Social | Growth 2,26954,401,679.3,15,1208.45
+2026-05-18,Email,Email | Growth 3,24407,526,210.21,35,4531.56
+2026-05-18,Display,Display | Growth 4,15395,317,380.74,6,675.67
+2026-05-18,Affiliate,Affiliate | Growth 5,14215,325,602.13,16,2058.18
+2026-05-19,Paid Search,Paid Search | Growth 1,44365,813,1739.68,38,4311.03
+2026-05-19,Paid Social,Paid Social | Growth 2,11360,223,322.11,6,555.68
+2026-05-19,Email,Email | Growth 3,33317,701,274.53,51,4890.27
+2026-05-19,Display,Display | Growth 4,50009,1324,1366.98,17,1444.31
+2026-05-19,Affiliate,Affiliate | Growth 5,33459,832,1630.57,34,4306.43
+2026-05-20,Paid Search,Paid Search | Growth 1,37294,641,1506.1,33,4076.33
+2026-05-20,Paid Social,Paid Social | Growth 2,15805,322,526.74,9,849.42
+2026-05-20,Email,Email | Growth 3,39988,1087,416.7,81,9115.15
+2026-05-20,Display,Display | Growth 4,19442,390,447.17,9,791.32
+2026-05-20,Affiliate,Affiliate | Growth 5,27409,594,1037.95,29,2553.49
+2026-05-21,Paid Search,Paid Search | Growth 1,10954,166,341.4,8,1019.72
+2026-05-21,Paid Social,Paid Social | Growth 2,33371,570,965.55,18,2098.91
+2026-05-21,Email,Email | Growth 3,25961,651,283.85,49,4320.93
+2026-05-21,Display,Display | Growth 4,36984,782,943.91,11,1280.19
+2026-05-21,Affiliate,Affiliate | Growth 5,14609,401,747.5,16,1997.09
+2026-05-22,Paid Search,Paid Search | Growth 1,46074,821,1849.92,45,4135.31
+2026-05-22,Paid Social,Paid Social | Growth 2,28235,473,685.32,15,1235.24
+2026-05-22,Email,Email | Growth 3,55687,1333,519.92,99,8764.63
+2026-05-22,Display,Display | Growth 4,45544,1075,1195.14,12,1355.82
+2026-05-22,Affiliate,Affiliate | Growth 5,47116,1306,2159.96,59,7570.7
+2026-05-23,Paid Search,Paid Search | Growth 1,29097,520,1268.92,25,2826.68
+2026-05-23,Paid Social,Paid Social | Growth 2,35583,652,910.27,18,1510.42
+2026-05-23,Email,Email | Growth 3,54678,1049,427.51,80,9655.6
+2026-05-23,Display,Display | Growth 4,56904,1338,1544.77,18,1416.63
+2026-05-23,Affiliate,Affiliate | Growth 5,38671,1030,1791.19,47,5726.53
+2026-05-24,Paid Search,Paid Search | Growth 1,12217,274,571.99,14,1603.95
+2026-05-24,Paid Social,Paid Social | Growth 2,46328,975,1556.01,27,2746.57
+2026-05-24,Email,Email | Growth 3,21811,465,179.67,31,2639.88
+2026-05-24,Display,Display | Growth 4,15900,403,424.23,8,763.14
+2026-05-24,Affiliate,Affiliate | Growth 5,41520,988,1927.49,38,3199.64
+2026-05-25,Paid Search,Paid Search | Growth 1,52427,1083,2361.47,61,7654.82
+2026-05-25,Paid Social,Paid Social | Growth 2,24621,384,601.51,12,1252.86
+2026-05-25,Email,Email | Growth 3,32583,747,332.82,47,4449.6
+2026-05-25,Display,Display | Growth 4,23321,599,603.46,7,573.13
+2026-05-25,Affiliate,Affiliate | Growth 5,36906,926,1613.03,34,2998.6
+2026-05-26,Paid Search,Paid Search | Growth 1,55779,839,1751.9,48,5285.62
+2026-05-26,Paid Social,Paid Social | Growth 2,45822,892,1440.65,25,3056.74
+2026-05-26,Email,Email | Growth 3,18795,399,161.68,29,3302.83
+2026-05-26,Display,Display | Growth 4,32862,828,869.93,19,1677.69
+2026-05-26,Affiliate,Affiliate | Growth 5,49297,1274,2256.99,49,4968.71
+2026-05-27,Paid Search,Paid Search | Growth 1,39801,762,1790.1,44,4599.96
+2026-05-27,Paid Social,Paid Social | Growth 2,21362,503,819.61,11,1142.66
+2026-05-27,Email,Email | Growth 3,32820,742,339.22,49,4499.21
+2026-05-27,Display,Display | Growth 4,50467,1047,1047.44,11,873.15
+2026-05-27,Affiliate,Affiliate | Growth 5,56395,1679,2763.24,81,10416.03
+2026-05-28,Paid Search,Paid Search | Growth 1,34645,718,1548.26,40,4712.91
+2026-05-28,Paid Social,Paid Social | Growth 2,35343,805,1144.33,25,1966.83
+2026-05-28,Email,Email | Growth 3,54859,1253,557.98,80,9898.5
+2026-05-28,Display,Display | Growth 4,30217,739,869.6,13,1170.57
+2026-05-28,Affiliate,Affiliate | Growth 5,13446,337,549.12,13,1271.41
+2026-05-29,Paid Search,Paid Search | Growth 1,53306,842,1903.85,44,4126.6
+2026-05-29,Paid Social,Paid Social | Growth 2,51417,1235,2037.44,40,3343.58
+2026-05-29,Email,Email | Growth 3,34025,745,323.66,49,5382.15
+2026-05-29,Display,Display | Growth 4,50499,1189,1185.71,10,800.91
+2026-05-29,Affiliate,Affiliate | Growth 5,45551,1293,2325.3,51,5521.89
+2026-05-30,Paid Search,Paid Search | Growth 1,52681,1049,2439.06,61,5898.43
+2026-05-30,Paid Social,Paid Social | Growth 2,32072,722,1140.68,26,2491.77
+2026-05-30,Email,Email | Growth 3,36870,791,307.97,54,6815.13
+2026-05-30,Display,Display | Growth 4,41753,941,1108.63,19,2002.44
+2026-05-30,Affiliate,Affiliate | Growth 5,43192,1139,2220.53,61,7901.36
+2026-05-31,Paid Search,Paid Search | Growth 1,29429,601,1451.31,32,3458.21
+2026-05-31,Paid Social,Paid Social | Growth 2,33641,587,918.76,16,1627.53
+2026-05-31,Email,Email | Growth 3,19404,418,162.86,31,4048.66
+2026-05-31,Display,Display | Growth 4,39611,884,1055.43,19,1595.03
+2026-05-31,Affiliate,Affiliate | Growth 5,11521,290,537.45,13,1599.76
+2026-06-01,Paid Search,Paid Search | Growth 1,30085,585,1415.76,28,2964.04
+2026-06-01,Paid Social,Paid Social | Growth 2,33836,678,1052.16,14,1590.09
+2026-06-01,Email,Email | Growth 3,55235,1176,449.9,86,7785.78
+2026-06-01,Display,Display | Growth 4,16262,324,376.84,7,867.41
+2026-06-01,Affiliate,Affiliate | Growth 5,23002,513,952.76,23,1985.51
+2026-06-02,Paid Search,Paid Search | Growth 1,48996,947,1954.48,49,6267.67
+2026-06-02,Paid Social,Paid Social | Growth 2,29490,530,830.96,9,822.48
+2026-06-02,Email,Email | Growth 3,47231,1187,504.72,78,7441.69
+2026-06-02,Display,Display | Growth 4,30055,551,577.5,7,561.28
+2026-06-02,Affiliate,Affiliate | Growth 5,10522,239,462.81,10,1146.7
+2026-06-03,Paid Search,Paid Search | Growth 1,41702,724,1733.79,32,3462.37
+2026-06-03,Paid Social,Paid Social | Growth 2,44281,884,1242.8,30,3607.3
+2026-06-03,Email,Email | Growth 3,23516,501,190.24,36,3685.03
+2026-06-03,Display,Display | Growth 4,52436,1170,1160.03,23,2727.14
+2026-06-03,Affiliate,Affiliate | Growth 5,14342,317,547.92,12,1562.46
+2026-06-04,Paid Search,Paid Search | Growth 1,45948,735,1636.26,40,4004.53
+2026-06-04,Paid Social,Paid Social | Growth 2,27109,524,865.27,14,1796.68
+2026-06-04,Email,Email | Growth 3,35115,844,350.38,64,7889.25
+2026-06-04,Display,Display | Growth 4,50943,1313,1516.44,21,2484.12
+2026-06-04,Affiliate,Affiliate | Growth 5,35580,968,1741.83,35,2734.68
+2026-06-05,Paid Search,Paid Search | Growth 1,53408,691,1439.43,34,3968.52
+2026-06-05,Paid Social,Paid Social | Growth 2,48854,985,1493.79,35,3512.51
+2026-06-05,Email,Email | Growth 3,53999,1189,513.85,90,9776.15
+2026-06-05,Display,Display | Growth 4,35969,1116,1303.7,22,2046.35
+2026-06-05,Affiliate,Affiliate | Growth 5,33648,941,1859.09,48,6125.81
+2026-06-06,Paid Search,Paid Search | Growth 1,53630,979,2250.96,53,5689.07
+2026-06-06,Paid Social,Paid Social | Growth 2,46879,904,1504.4,36,3548.55
+2026-06-06,Email,Email | Growth 3,44867,994,411.83,76,6558.08
+2026-06-06,Display,Display | Growth 4,27359,723,723.52,12,1242.81
+2026-06-06,Affiliate,Affiliate | Growth 5,48135,1336,2503.46,63,5690.67
+2026-06-07,Paid Search,Paid Search | Growth 1,42607,792,1712.0,40,4295.25
+2026-06-07,Paid Social,Paid Social | Growth 2,37149,752,1101.55,18,1861.77
+2026-06-07,Email,Email | Growth 3,29416,798,309.32,49,6107.3
+2026-06-07,Display,Display | Growth 4,32062,844,899.44,13,1219.31
+2026-06-07,Affiliate,Affiliate | Growth 5,12069,274,535.21,9,951.96
+2026-06-08,Paid Search,Paid Search | Growth 1,46726,973,2190.97,48,4222.08
+2026-06-08,Paid Social,Paid Social | Growth 2,23680,551,915.67,20,2464.18
+2026-06-08,Email,Email | Growth 3,54665,1238,547.2,86,8133.95
+2026-06-08,Display,Display | Growth 4,50823,1183,1271.9,29,2663.95
+2026-06-08,Affiliate,Affiliate | Growth 5,30625,873,1437.43,37,4468.46
+2026-06-09,Paid Search,Paid Search | Growth 1,39044,831,2024.99,38,3765.2
+2026-06-09,Paid Social,Paid Social | Growth 2,28757,693,1134.16,23,2792.42
+2026-06-09,Email,Email | Growth 3,13139,305,117.51,20,2637.49
+2026-06-09,Display,Display | Growth 4,25385,631,685.54,12,1020.26
+2026-06-09,Affiliate,Affiliate | Growth 5,10557,291,569.43,12,1028.79
+2026-06-10,Paid Search,Paid Search | Growth 1,33499,470,993.83,28,3175.94
+2026-06-10,Paid Social,Paid Social | Growth 2,28838,465,777.01,18,2079.09
+2026-06-10,Email,Email | Growth 3,25502,644,252.07,47,6113.35
+2026-06-10,Display,Display | Growth 4,33752,781,850.67,10,1140.96
+2026-06-10,Affiliate,Affiliate | Growth 5,39052,1049,2033.65,48,5409.96
+2026-06-11,Paid Search,Paid Search | Growth 1,17119,376,924.7,18,1808.04
+2026-06-11,Paid Social,Paid Social | Growth 2,19282,349,493.54,12,1076.39
+2026-06-11,Email,Email | Growth 3,22674,484,194.2,35,4271.93
+2026-06-11,Display,Display | Growth 4,47765,1047,1048.46,19,1841.14
+2026-06-11,Affiliate,Affiliate | Growth 5,21462,632,1219.32,30,2680.51
+2026-06-12,Paid Search,Paid Search | Growth 1,28729,552,1168.26,30,2474.36
+2026-06-12,Paid Social,Paid Social | Growth 2,33986,673,950.79,14,1778.71
+2026-06-12,Email,Email | Growth 3,17960,403,175.33,25,2516.74
+2026-06-12,Display,Display | Growth 4,26411,639,686.03,12,1169.24
+2026-06-12,Affiliate,Affiliate | Growth 5,20418,478,825.34,19,2293.23
+2026-06-13,Paid Search,Paid Search | Growth 1,47513,1015,2316.41,55,4448.4
+2026-06-13,Paid Social,Paid Social | Growth 2,51939,1362,1972.19,38,3963.42
+2026-06-13,Email,Email | Growth 3,14903,363,147.83,23,2558.0
+2026-06-13,Display,Display | Growth 4,19317,466,465.33,4,331.93
+2026-06-13,Affiliate,Affiliate | Growth 5,47685,1235,2189.03,49,3947.38
+2026-06-14,Paid Search,Paid Search | Growth 1,36451,613,1359.95,32,2917.74
+2026-06-14,Paid Social,Paid Social | Growth 2,30722,705,996.77,23,2205.45
+2026-06-14,Email,Email | Growth 3,37945,865,358.87,57,7116.47
+2026-06-14,Display,Display | Growth 4,19445,564,651.96,7,860.63
+2026-06-14,Affiliate,Affiliate | Growth 5,46683,1287,2456.43,64,6634.32
+2026-06-15,Paid Search,Paid Search | Growth 1,18743,329,792.22,16,1956.24
+2026-06-15,Paid Social,Paid Social | Growth 2,41352,851,1440.9,19,2210.07
+2026-06-15,Email,Email | Growth 3,15643,318,144.43,20,2185.49
+2026-06-15,Display,Display | Growth 4,47024,1082,1303.26,19,2225.58
+2026-06-15,Affiliate,Affiliate | Growth 5,56687,1594,2703.47,75,9318.81
+2026-06-16,Paid Search,Paid Search | Growth 1,49338,859,1774.32,40,3660.37
+2026-06-16,Paid Social,Paid Social | Growth 2,52490,1102,1605.71,35,3696.79
+2026-06-16,Email,Email | Growth 3,53227,960,423.47,62,5987.1
+2026-06-16,Display,Display | Growth 4,34150,861,1028.14,17,2233.15
+2026-06-16,Affiliate,Affiliate | Growth 5,23556,532,878.77,20,1623.09
+2026-06-17,Paid Search,Paid Search | Growth 1,31767,578,1258.1,31,3473.7
+2026-06-17,Paid Social,Paid Social | Growth 2,49535,935,1582.95,30,3664.86
+2026-06-17,Email,Email | Growth 3,33895,968,423.18,72,8563.19
+2026-06-17,Display,Display | Growth 4,49651,950,958.26,23,2952.76
+2026-06-17,Affiliate,Affiliate | Growth 5,31424,804,1571.04,30,2547.17
+2026-06-18,Paid Search,Paid Search | Growth 1,22278,351,821.05,16,1528.6
+2026-06-18,Paid Social,Paid Social | Growth 2,11603,226,354.67,6,678.25
+2026-06-18,Email,Email | Growth 3,12291,284,117.26,19,1497.99
+2026-06-18,Display,Display | Growth 4,24591,537,552.68,10,865.02
+2026-06-18,Affiliate,Affiliate | Growth 5,21315,569,1050.74,27,3269.73
+2026-06-19,Paid Search,Paid Search | Growth 1,57853,1026,2338.08,54,5468.46
+2026-06-19,Paid Social,Paid Social | Growth 2,39496,817,1248.07,22,2530.77
+2026-06-19,Email,Email | Growth 3,51066,1075,463.04,73,5816.53
+2026-06-19,Display,Display | Growth 4,53082,1478,1640.43,23,2201.18
+2026-06-19,Affiliate,Affiliate | Growth 5,51205,1112,1991.96,64,6421.89
+2026-06-20,Paid Search,Paid Search | Growth 1,58401,807,1739.6,39,4485.86
+2026-06-20,Paid Social,Paid Social | Growth 2,60916,1122,1663.62,39,4395.58
+2026-06-20,Email,Email | Growth 3,13385,277,118.86,19,2233.36
+2026-06-20,Display,Display | Growth 4,43422,848,892.37,18,1673.92
+2026-06-20,Affiliate,Affiliate | Growth 5,46833,1286,2264.32,64,5751.94
+2026-06-21,Paid Search,Paid Search | Growth 1,30763,625,1464.26,31,3204.72
+2026-06-21,Paid Social,Paid Social | Growth 2,52357,1102,1768.19,40,5170.39
+2026-06-21,Email,Email | Growth 3,39682,918,366.85,56,5780.34
+2026-06-21,Display,Display | Growth 4,27965,541,559.83,13,1098.16
+2026-06-21,Affiliate,Affiliate | Growth 5,41045,1033,1674.18,54,4270.26
+2026-06-22,Paid Search,Paid Search | Growth 1,62925,1057,2481.69,52,6057.78
+2026-06-22,Paid Social,Paid Social | Growth 2,56753,1110,1888.04,28,3588.54
+2026-06-22,Email,Email | Growth 3,35432,775,302.22,52,5504.53
+2026-06-22,Display,Display | Growth 4,48192,1275,1436.18,17,1693.26
+2026-06-22,Affiliate,Affiliate | Growth 5,38489,991,1674.03,44,5357.25
+2026-06-23,Paid Search,Paid Search | Growth 1,51116,888,1947.8,44,5363.46
+2026-06-23,Paid Social,Paid Social | Growth 2,48341,959,1500.43,37,3907.59
+2026-06-23,Email,Email | Growth 3,13307,333,136.68,23,2172.7
+2026-06-23,Display,Display | Growth 4,36384,849,942.28,16,1619.95
+2026-06-23,Affiliate,Affiliate | Growth 5,37149,876,1528.23,37,3300.29
+2026-06-24,Paid Search,Paid Search | Growth 1,23310,502,1137.77,27,2308.45
+2026-06-24,Paid Social,Paid Social | Growth 2,16875,330,520.31,10,799.45
+2026-06-24,Email,Email | Growth 3,59626,1587,635.02,94,10626.84
+2026-06-24,Display,Display | Growth 4,33098,866,871.26,18,1589.54
+2026-06-24,Affiliate,Affiliate | Growth 5,37995,859,1446.57,38,3394.43
+2026-06-25,Paid Search,Paid Search | Growth 1,51445,927,2000.37,50,6489.37
+2026-06-25,Paid Social,Paid Social | Growth 2,16841,366,591.68,14,1540.57
+2026-06-25,Email,Email | Growth 3,22707,523,202.35,37,3516.44
+2026-06-25,Display,Display | Growth 4,64469,1550,1771.43,24,2318.95
+2026-06-25,Affiliate,Affiliate | Growth 5,29824,805,1429.32,36,4662.28
+2026-06-26,Paid Search,Paid Search | Growth 1,16981,318,718.63,18,1478.22
+2026-06-26,Paid Social,Paid Social | Growth 2,45681,827,1189.4,21,2377.16
+2026-06-26,Email,Email | Growth 3,22982,490,203.37,31,2810.09
+2026-06-26,Display,Display | Growth 4,12616,269,279.34,2,262.97
+2026-06-26,Affiliate,Affiliate | Growth 5,32083,977,1927.29,44,3623.7
+2026-06-27,Paid Search,Paid Search | Growth 1,57779,820,1665.71,36,3689.01
+2026-06-27,Paid Social,Paid Social | Growth 2,29793,477,692.08,12,1167.41
+2026-06-27,Email,Email | Growth 3,63459,1780,753.34,114,11941.07
+2026-06-27,Display,Display | Growth 4,58411,1366,1400.9,20,1844.89
+2026-06-27,Affiliate,Affiliate | Growth 5,66201,1774,2901.34,68,7317.22
+2026-06-28,Paid Search,Paid Search | Growth 1,21824,393,875.9,21,2455.92
+2026-06-28,Paid Social,Paid Social | Growth 2,61369,1111,1658.29,38,4598.35
+2026-06-28,Email,Email | Growth 3,24524,606,262.26,43,4468.63
+2026-06-28,Display,Display | Growth 4,47835,1156,1234.74,21,2257.32
+2026-06-28,Affiliate,Affiliate | Growth 5,61931,1480,2564.54,74,7285.85
+2026-06-29,Paid Search,Paid Search | Growth 1,14821,193,456.27,9,1151.38
+2026-06-29,Paid Social,Paid Social | Growth 2,57930,1503,2217.73,43,3969.51
+2026-06-29,Email,Email | Growth 3,31051,527,241.24,40,4301.88
+2026-06-29,Display,Display | Growth 4,32787,718,841.64,17,1595.01
+2026-06-29,Affiliate,Affiliate | Growth 5,29689,754,1438.65,29,3363.93
+2026-06-30,Paid Search,Paid Search | Growth 1,65854,1083,2478.73,47,5668.84
+2026-06-30,Paid Social,Paid Social | Growth 2,49302,1195,2004.17,38,3770.14
+2026-06-30,Email,Email | Growth 3,28339,605,250.02,45,3580.64
+2026-06-30,Display,Display | Growth 4,58085,1342,1498.04,18,1842.07
+2026-06-30,Affiliate,Affiliate | Growth 5,35332,819,1407.63,40,3788.85

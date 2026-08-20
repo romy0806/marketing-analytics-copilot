@@ -1,0 +1,36 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local databases, reports, and exports
+*.db
+*.sqlite
+*.sqlite3
+output/
+reports/
+*.pdf
+*.pptx
+
+# Streamlit secrets, IDEs, and operating systems
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python packaging metadata
+*.egg-info/

@@ -1,0 +1,751 @@
+journey_id,path,converted,revenue
+1,Paid Social,False,0.0
+2,Email > Paid Search > Affiliate > Display,False,0.0
+3,Paid Social > Paid Social > Affiliate,False,0.0
+4,Display,False,0.0
+5,Paid Social > Paid Search > Display,False,0.0
+6,Display > Paid Social,False,0.0
+7,Display > Paid Search > Paid Social,True,90.80026444472836
+8,Email > Display > Affiliate > Paid Social > Paid Social,False,0.0
+9,Paid Search > Paid Social > Paid Search > Email,False,0.0
+10,Display,False,0.0
+11,Display,False,0.0
+12,Paid Social > Paid Search,False,0.0
+13,Paid Search > Paid Search > Display > Email,False,0.0
+14,Display,False,0.0
+15,Paid Search > Paid Search > Email,False,0.0
+16,Email > Display > Email,False,0.0
+17,Paid Social,True,110.57021724626537
+18,Paid Search > Paid Social > Display,False,0.0
+19,Paid Search > Paid Search > Email > Paid Social > Display,False,0.0
+20,Paid Social,False,0.0
+21,Paid Search > Paid Search,False,0.0
+22,Paid Social,False,0.0
+23,Paid Search > Email > Paid Social > Paid Social > Paid Social,False,0.0
+24,Paid Social > Paid Search > Paid Search,False,0.0
+25,Email > Paid Search,False,0.0
+26,Display > Email > Paid Social > Paid Search > Paid Search,False,0.0
+27,Paid Search,False,0.0
+28,Email > Paid Search > Display,False,0.0
+29,Paid Social > Email > Email,False,0.0
+30,Paid Search > Paid Social > Paid Search > Paid Social,False,0.0
+31,Paid Search > Email > Paid Search > Affiliate,False,0.0
+32,Paid Social,False,0.0
+33,Affiliate > Paid Social,False,0.0
+34,Paid Search,False,0.0
+35,Affiliate > Email > Paid Social > Paid Search,True,116.44706817300764
+36,Paid Social > Paid Search > Display,False,0.0
+37,Paid Social > Paid Search > Email,True,126.15958442843312
+38,Email,False,0.0
+39,Affiliate > Paid Search,True,118.83967285740383
+40,Paid Social,False,0.0
+41,Paid Social > Affiliate > Paid Search,False,0.0
+42,Paid Search > Affiliate > Paid Search > Paid Search > Paid Social,False,0.0
+43,Display,False,0.0
+44,Affiliate > Paid Social > Paid Social > Display > Email,False,0.0
+45,Display > Paid Search > Affiliate > Paid Search > Paid Search,False,0.0
+46,Paid Search,False,0.0
+47,Display > Paid Search,False,0.0
+48,Display > Affiliate > Paid Social,True,80.97554013957411
+49,Paid Search,False,0.0
+50,Paid Search > Paid Social,False,0.0
+51,Paid Search > Display > Email > Email,True,88.66276625552412
+52,Affiliate > Paid Social > Paid Social,False,0.0
+53,Affiliate > Paid Search > Affiliate,True,118.86386296287773
+54,Email > Paid Search > Paid Search > Paid Social,False,0.0
+55,Affiliate,False,0.0
+56,Paid Social > Display > Paid Search,True,138.06000304179156
+57,Paid Search > Paid Social,False,0.0
+58,Display > Email > Paid Social > Paid Social,False,0.0
+59,Display,False,0.0
+60,Paid Search > Paid Search > Display > Display,True,84.65911998686246
+61,Paid Search > Display > Paid Social,True,144.4679330741215
+62,Paid Search > Paid Search > Paid Search,True,81.48036114355081
+63,Paid Search > Paid Search > Email > Email,False,0.0
+64,Paid Social,False,0.0
+65,Display > Paid Search > Paid Search > Paid Search,False,0.0
+66,Email > Paid Social > Paid Search > Paid Social > Paid Social,True,138.34209876519918
+67,Affiliate,True,139.05024661184268
+68,Affiliate,False,0.0
+69,Display > Email,False,0.0
+70,Paid Search > Paid Social > Paid Social > Display > Paid Social,False,0.0
+71,Paid Search > Paid Search > Paid Social > Paid Social,False,0.0
+72,Paid Social > Paid Social > Paid Social > Paid Social,False,0.0
+73,Affiliate > Affiliate,False,0.0
+74,Paid Social > Paid Social,False,0.0
+75,Display > Paid Social > Email,False,0.0
+76,Email > Paid Search > Email > Display,True,123.00658183793439
+77,Email > Paid Search > Affiliate > Paid Search,False,0.0
+78,Display,False,0.0
+79,Display > Affiliate > Paid Search,False,0.0
+80,Paid Search > Email > Paid Search > Email,False,0.0
+81,Paid Social > Display > Display,False,0.0
+82,Email > Affiliate > Paid Search,True,86.13963083375378
+83,Paid Social > Display > Email,False,0.0
+84,Affiliate > Display > Paid Search > Paid Social,False,0.0
+85,Paid Search > Affiliate,False,0.0
+86,Paid Social,False,0.0
+87,Affiliate,False,0.0
+88,Paid Social > Paid Social > Affiliate,False,0.0
+89,Paid Search > Display > Email > Paid Search > Email,False,0.0
+90,Paid Search > Paid Social > Display > Paid Search > Paid Social,False,0.0
+91,Affiliate,False,0.0
+92,Paid Search > Affiliate,False,0.0
+93,Display > Paid Search > Affiliate > Email,False,0.0
+94,Paid Search > Affiliate,True,96.85796406288028
+95,Display > Paid Search > Affiliate,False,0.0
+96,Paid Search,True,83.61605419100792
+97,Display > Paid Search > Display > Paid Search > Display,False,0.0
+98,Display > Email > Display > Paid Search,True,88.74465755139502
+99,Display > Email > Display > Paid Search,False,0.0
+100,Paid Search > Paid Search > Email,False,0.0
+101,Paid Search > Email > Paid Search > Affiliate,False,0.0
+102,Paid Search > Paid Search > Paid Search > Affiliate,False,0.0
+103,Email > Email > Paid Search,False,0.0
+104,Paid Social > Email > Email > Email,False,0.0
+105,Paid Social,False,0.0
+106,Paid Social,False,0.0
+107,Paid Search > Paid Social > Paid Social > Email > Email,False,0.0
+108,Paid Social,False,0.0
+109,Paid Social > Paid Search > Paid Social > Paid Social > Paid Search,False,0.0
+110,Email > Email > Email,False,0.0
+111,Display > Paid Social > Paid Social > Email,False,0.0
+112,Paid Social > Email,False,0.0
+113,Paid Social,False,0.0
+114,Display > Paid Social > Display > Paid Social > Paid Search,True,138.9395247727624
+115,Paid Search > Paid Social > Paid Search > Paid Social > Display,True,137.90213971644806
+116,Display,False,0.0
+117,Email > Paid Search > Paid Social > Affiliate,False,0.0
+118,Display,False,0.0
+119,Email > Paid Social > Email > Paid Search,True,116.75618120770828
+120,Paid Search > Paid Search > Display > Affiliate,False,0.0
+121,Affiliate > Paid Search,False,0.0
+122,Paid Social > Paid Search > Display > Paid Social > Paid Social,True,92.66486565616077
+123,Paid Search > Paid Search,False,0.0
+124,Paid Social > Email > Paid Social > Paid Search > Paid Search,False,0.0
+125,Email > Email > Display > Paid Search > Paid Social,False,0.0
+126,Paid Social > Display > Paid Social > Display,False,0.0
+127,Affiliate > Email,False,0.0
+128,Paid Social > Paid Social > Paid Social,False,0.0
+129,Affiliate,False,0.0
+130,Paid Search > Paid Social,False,0.0
+131,Affiliate > Paid Social,False,0.0
+132,Email,True,99.46154746205697
+133,Email,False,0.0
+134,Email > Paid Social > Display > Affiliate,False,0.0
+135,Display > Display,False,0.0
+136,Email > Paid Social > Paid Social > Email > Affiliate,False,0.0
+137,Email,False,0.0
+138,Paid Social > Paid Search,True,134.4140189270425
+139,Affiliate > Paid Social > Affiliate > Paid Social > Display,True,118.88231970964347
+140,Display > Affiliate > Display,True,106.0891638914714
+141,Paid Search > Email > Email > Display > Display,False,0.0
+142,Display,True,96.4174605308909
+143,Display,True,116.02405394814448
+144,Email > Paid Search > Paid Social > Affiliate,False,0.0
+145,Display > Paid Social,False,0.0
+146,Paid Search > Email,False,0.0
+147,Affiliate,False,0.0
+148,Paid Search > Paid Social,False,0.0
+149,Affiliate > Paid Search > Paid Social,True,120.24103507361235
+150,Affiliate > Email > Email > Paid Social > Affiliate,False,0.0
+151,Paid Social > Paid Search,False,0.0
+152,Paid Search,False,0.0
+153,Paid Social > Paid Social > Affiliate > Display > Paid Social,False,0.0
+154,Affiliate > Paid Search > Paid Social > Affiliate,False,0.0
+155,Email > Email > Paid Search > Paid Search > Paid Social,True,141.2020055703565
+156,Paid Search > Email > Display > Display,False,0.0
+157,Affiliate > Email > Display > Affiliate > Display,True,119.35195136163006
+158,Paid Search > Email > Affiliate,False,0.0
+159,Paid Search > Affiliate > Paid Search > Paid Search > Paid Search,True,111.85824896882336
+160,Paid Social > Paid Social > Paid Search,True,106.91530645929497
+161,Email > Paid Search > Paid Social > Paid Social,False,0.0
+162,Paid Search,True,140.39351946186147
+163,Paid Social,False,0.0
+164,Paid Social,False,0.0
+165,Display > Paid Search > Paid Social,False,0.0
+166,Paid Social > Email > Paid Search > Paid Social,False,0.0
+167,Paid Social > Email > Paid Search,True,89.67437601469715
+168,Affiliate,True,93.18253823679463
+169,Paid Search > Email > Paid Search > Email > Email,False,0.0
+170,Paid Search,False,0.0
+171,Paid Search > Display > Display,False,0.0
+172,Affiliate > Paid Social > Email > Affiliate,False,0.0
+173,Paid Social > Display > Email > Paid Search,False,0.0
+174,Paid Social > Paid Search > Paid Search > Paid Social > Paid Search,True,130.7628324595608
+175,Email > Paid Social > Affiliate > Email > Paid Search,True,128.5166798850791
+176,Paid Search > Paid Social > Affiliate > Paid Search,True,149.51592073513547
+177,Paid Search > Affiliate > Affiliate,False,0.0
+178,Email > Paid Search > Paid Search,False,0.0
+179,Email,False,0.0
+180,Paid Search > Email,True,141.1721948532661
+181,Email > Paid Social > Paid Social > Email > Email,False,0.0
+182,Display > Affiliate,False,0.0
+183,Paid Search > Display > Paid Social > Paid Social > Paid Search,False,0.0
+184,Paid Social > Email > Paid Search,False,0.0
+185,Paid Search > Display,False,0.0
+186,Paid Search,False,0.0
+187,Display > Paid Social > Paid Social > Display > Email,False,0.0
+188,Email > Paid Search > Affiliate > Display,False,0.0
+189,Paid Search > Display > Paid Search,False,0.0
+190,Paid Social,False,0.0
+191,Paid Social > Paid Social > Email > Email > Paid Social,False,0.0
+192,Affiliate > Paid Social > Paid Search > Paid Social > Paid Social,True,91.40100503881884
+193,Paid Social > Affiliate,False,0.0
+194,Paid Search > Display > Affiliate > Paid Search,True,93.0036294409761
+195,Paid Social > Paid Search > Paid Search,False,0.0
+196,Affiliate > Email > Paid Social,True,97.67054033847111
+197,Display,False,0.0
+198,Affiliate > Affiliate,False,0.0
+199,Paid Search > Paid Search,False,0.0
+200,Paid Social > Paid Search > Display > Email > Paid Social,True,97.72788320801382
+201,Display > Email > Email,False,0.0
+202,Paid Social,False,0.0
+203,Display,False,0.0
+204,Affiliate > Paid Search > Affiliate > Paid Search,False,0.0
+205,Paid Search,False,0.0
+206,Paid Social > Paid Search > Email > Display > Display,True,117.15952760014702
+207,Paid Search > Paid Search > Affiliate > Affiliate,False,0.0
+208,Paid Social > Paid Social,False,0.0
+209,Paid Social > Paid Search,True,146.65748010919782
+210,Paid Social > Affiliate > Paid Search,False,0.0
+211,Paid Search > Paid Search > Paid Search > Affiliate > Paid Social,False,0.0
+212,Paid Social > Paid Social,False,0.0
+213,Affiliate > Display > Display > Paid Social,True,144.44661007914976
+214,Paid Social,True,103.968257376744
+215,Email,False,0.0
+216,Display > Paid Search > Affiliate > Paid Social,False,0.0
+217,Affiliate > Paid Search > Paid Search > Paid Social,True,90.6628697110303
+218,Email,False,0.0
+219,Paid Social,False,0.0
+220,Paid Social > Email > Email > Paid Social > Affiliate,False,0.0
+221,Email > Display > Paid Search,False,0.0
+222,Affiliate,False,0.0
+223,Paid Social > Email,False,0.0
+224,Affiliate > Paid Social > Email > Paid Social > Email,False,0.0
+225,Affiliate > Paid Social > Email,False,0.0
+226,Paid Social > Paid Social > Paid Search,True,126.72429462027306
+227,Email,True,102.85827898702459
+228,Paid Search > Display > Display > Paid Search,False,0.0
+229,Paid Search,False,0.0
+230,Paid Search,False,0.0
+231,Paid Search > Paid Social > Email > Affiliate > Email,True,123.78347098397555
+232,Paid Social > Affiliate > Paid Social > Email > Paid Search,True,141.25753293257583
+233,Paid Social > Affiliate > Display > Paid Social > Paid Social,False,0.0
+234,Email > Paid Social > Paid Search > Affiliate,False,0.0
+235,Affiliate > Display,False,0.0
+236,Display > Paid Social > Paid Social > Paid Search > Email,True,98.04658867916481
+237,Paid Social > Paid Search > Display,False,0.0
+238,Paid Search > Paid Search > Paid Social,False,0.0
+239,Paid Search,False,0.0
+240,Paid Search > Paid Social > Affiliate > Paid Search > Paid Search,False,0.0
+241,Affiliate > Affiliate > Paid Search,True,135.35165817271957
+242,Paid Search > Affiliate > Email > Paid Search,False,0.0
+243,Paid Social > Paid Social > Paid Social,False,0.0
+244,Email,False,0.0
+245,Paid Social,False,0.0
+246,Email > Affiliate > Paid Social > Paid Social > Paid Social,True,127.05851018564114
+247,Display > Display > Display > Paid Social,False,0.0
+248,Display > Display,False,0.0
+249,Paid Search > Display,True,90.74678654382298
+250,Paid Social > Paid Search > Paid Search > Paid Search > Paid Social,False,0.0
+251,Email,False,0.0
+252,Paid Search,False,0.0
+253,Display,False,0.0
+254,Display > Paid Search > Paid Social > Email > Paid Search,False,0.0
+255,Display > Paid Social,False,0.0
+256,Paid Search > Paid Search > Display,True,86.01876450776616
+257,Paid Search > Display,False,0.0
+258,Affiliate,False,0.0
+259,Paid Social > Paid Social > Display > Affiliate > Display,False,0.0
+260,Paid Search > Email > Paid Search > Email,False,0.0
+261,Display > Email > Paid Search > Paid Search,False,0.0
+262,Paid Social > Paid Search > Paid Social,False,0.0
+263,Email,False,0.0
+264,Paid Search > Paid Social > Paid Social > Email > Email,True,80.0747225515923
+265,Affiliate,False,0.0
+266,Paid Search > Affiliate,False,0.0
+267,Affiliate > Paid Search > Paid Search > Email > Paid Search,False,0.0
+268,Paid Search > Paid Search > Paid Search,False,0.0
+269,Paid Search > Display > Paid Social,False,0.0
+270,Paid Search,False,0.0
+271,Email > Paid Search,False,0.0
+272,Affiliate > Paid Search,True,88.07285066776916
+273,Paid Search > Display > Display,False,0.0
+274,Paid Social > Affiliate > Paid Search > Paid Social,False,0.0
+275,Email > Display > Paid Search,False,0.0
+276,Paid Social > Paid Social > Affiliate > Paid Social > Paid Social,False,0.0
+277,Paid Social > Paid Search > Paid Search,False,0.0
+278,Email,False,0.0
+279,Paid Social > Email > Affiliate > Affiliate,False,0.0
+280,Paid Social > Paid Social > Email,False,0.0
+281,Paid Social > Paid Social,False,0.0
+282,Paid Social > Paid Search > Paid Search > Email,False,0.0
+283,Email > Display > Paid Search > Display > Affiliate,False,0.0
+284,Email > Paid Search,False,0.0
+285,Affiliate > Email > Paid Search > Paid Search > Email,False,0.0
+286,Paid Search > Display,False,0.0
+287,Paid Social > Paid Search,False,0.0
+288,Paid Social > Display > Paid Social,False,0.0
+289,Paid Search,False,0.0
+290,Paid Social > Paid Social,False,0.0
+291,Display,False,0.0
+292,Email > Display > Paid Social > Paid Search > Display,False,0.0
+293,Affiliate > Email,False,0.0
+294,Paid Social > Paid Social > Paid Search,False,0.0
+295,Paid Search > Paid Social,False,0.0
+296,Paid Search > Paid Social > Paid Social > Email > Paid Search,False,0.0
+297,Email,True,112.32090380291567
+298,Paid Social > Paid Search,True,93.1932012108611
+299,Paid Search > Affiliate > Paid Social,False,0.0
+300,Affiliate > Paid Search,False,0.0
+301,Email > Paid Social > Paid Social > Paid Search > Paid Social,False,0.0
+302,Affiliate > Paid Search > Email > Paid Social > Affiliate,True,145.51118714077563
+303,Paid Search > Paid Search > Display > Paid Search,False,0.0
+304,Affiliate > Email > Paid Social > Paid Social > Paid Search,False,0.0
+305,Paid Search > Paid Search,False,0.0
+306,Paid Search > Display,False,0.0
+307,Affiliate > Display > Affiliate,True,135.7051995616879
+308,Paid Social > Paid Social > Affiliate > Affiliate > Email,False,0.0
+309,Paid Social > Paid Social > Paid Social,False,0.0
+310,Paid Search > Display > Paid Social,False,0.0
+311,Paid Search > Paid Search > Paid Search > Affiliate > Paid Search,False,0.0
+312,Affiliate > Affiliate > Paid Search > Paid Search,True,84.43299350917907
+313,Email,False,0.0
+314,Paid Social,False,0.0
+315,Display > Email > Display > Affiliate,False,0.0
+316,Paid Search > Paid Search,False,0.0
+317,Paid Social > Display > Paid Social > Paid Search,False,0.0
+318,Email > Email > Paid Social > Paid Search > Email,True,145.56687843055886
+319,Paid Search > Paid Social > Paid Social > Paid Social,False,0.0
+320,Affiliate,False,0.0
+321,Paid Social > Paid Search > Email,True,124.63262861603349
+322,Paid Search > Affiliate > Paid Social,False,0.0
+323,Paid Search > Display,False,0.0
+324,Display > Paid Social > Email,False,0.0
+325,Paid Social > Email > Email > Affiliate,False,0.0
+326,Paid Social > Display > Paid Social > Email,False,0.0
+327,Display > Paid Search > Paid Search,False,0.0
+328,Display > Affiliate,False,0.0
+329,Affiliate > Paid Search > Paid Search,False,0.0
+330,Paid Social,False,0.0
+331,Email > Paid Search > Paid Social > Paid Social,True,99.14007914886707
+332,Paid Social > Paid Search > Paid Social > Email,True,113.67861712342048
+333,Display > Display,False,0.0
+334,Display > Paid Search > Paid Social > Paid Search,False,0.0
+335,Paid Search > Display,False,0.0
+336,Paid Search > Paid Search,False,0.0
+337,Paid Social > Paid Search > Display > Affiliate,False,0.0
+338,Email > Display,False,0.0
+339,Affiliate > Affiliate > Display,False,0.0
+340,Paid Search > Paid Search > Paid Social > Paid Social,False,0.0
+341,Paid Social > Display > Paid Search,False,0.0
+342,Display > Display > Affiliate,False,0.0
+343,Paid Social,False,0.0
+344,Paid Search > Email > Affiliate > Paid Social > Paid Social,True,91.88599816408953
+345,Paid Search > Affiliate,False,0.0
+346,Display,False,0.0
+347,Paid Search > Display > Paid Search > Affiliate,True,127.43960301181286
+348,Display,False,0.0
+349,Affiliate > Paid Search > Paid Social > Paid Social > Paid Search,False,0.0
+350,Display > Paid Social,False,0.0
+351,Paid Search > Email > Affiliate > Paid Search > Paid Search,False,0.0
+352,Display > Paid Search,False,0.0
+353,Paid Social > Paid Search,False,0.0
+354,Paid Social > Paid Social > Display > Email,False,0.0
+355,Paid Social,False,0.0
+356,Affiliate > Paid Search > Email > Display > Paid Search,False,0.0
+357,Paid Search,False,0.0
+358,Paid Search > Display,False,0.0
+359,Paid Search > Paid Search > Paid Search,False,0.0
+360,Affiliate > Paid Social > Paid Search > Display > Paid Social,True,91.33590991747418
+361,Display > Paid Search > Affiliate > Display,False,0.0
+362,Paid Search > Paid Search > Display > Paid Social,False,0.0
+363,Paid Search > Display > Affiliate,False,0.0
+364,Paid Social > Display > Paid Social > Display,False,0.0
+365,Paid Search,True,96.68369705534421
+366,Paid Social > Paid Social > Email > Paid Social,False,0.0
+367,Paid Search > Email > Email > Paid Social > Paid Search,False,0.0
+368,Affiliate > Email > Affiliate > Affiliate > Paid Social,False,0.0
+369,Affiliate > Paid Search > Paid Social > Display,True,135.14549954472108
+370,Paid Social > Affiliate > Affiliate,False,0.0
+371,Paid Social > Email,False,0.0
+372,Display > Paid Search > Paid Search > Email,False,0.0
+373,Paid Search > Paid Social > Display > Paid Search,False,0.0
+374,Affiliate > Paid Search > Display,False,0.0
+375,Display > Affiliate > Paid Search,False,0.0
+376,Display > Paid Search > Paid Search > Paid Search > Affiliate,False,0.0
+377,Display,False,0.0
+378,Paid Social > Paid Social > Email > Paid Search,False,0.0
+379,Paid Social > Email > Paid Search > Affiliate > Affiliate,False,0.0
+380,Paid Social > Paid Search > Paid Search > Paid Search > Paid Search,True,149.28761484434114
+381,Paid Search,False,0.0
+382,Email,False,0.0
+383,Affiliate,False,0.0
+384,Paid Social > Email > Paid Social > Paid Social,False,0.0
+385,Display,False,0.0
+386,Paid Search,False,0.0
+387,Paid Social > Email > Display > Paid Search,False,0.0
+388,Paid Social > Paid Search > Email > Affiliate > Paid Search,False,0.0
+389,Paid Social > Email,False,0.0
+390,Email > Paid Search,False,0.0
+391,Email > Paid Search > Paid Social > Paid Social,True,95.56575495277676
+392,Paid Social > Display > Paid Search > Display,False,0.0
+393,Paid Social,False,0.0
+394,Email > Affiliate > Paid Social > Paid Social,False,0.0
+395,Paid Search > Paid Social > Paid Social > Affiliate > Paid Social,False,0.0
+396,Affiliate > Paid Social > Paid Search > Paid Search,True,80.03976904812612
+397,Display > Email > Paid Search > Email,True,145.8753399335288
+398,Paid Search > Email > Paid Social,False,0.0
+399,Display > Paid Search,False,0.0
+400,Paid Social > Display > Display,False,0.0
+401,Paid Search > Paid Search > Paid Search > Email > Affiliate,False,0.0
+402,Paid Social > Email,False,0.0
+403,Paid Search > Paid Social > Display,False,0.0
+404,Paid Social > Affiliate > Affiliate > Affiliate > Display,False,0.0
+405,Paid Social,False,0.0
+406,Paid Social > Email,False,0.0
+407,Paid Social > Paid Social > Paid Search > Paid Search,False,0.0
+408,Paid Social > Paid Search > Display > Paid Social,True,102.14530201357006
+409,Email,False,0.0
+410,Paid Search,True,120.72091085711004
+411,Display > Paid Search > Email > Paid Social > Paid Social,True,136.19265751485509
+412,Affiliate,True,92.50229229879824
+413,Paid Social > Paid Search > Paid Search,False,0.0
+414,Email > Email > Affiliate > Paid Social > Paid Social,False,0.0
+415,Paid Search > Paid Search > Paid Social > Email,True,110.74249592441544
+416,Email > Email,False,0.0
+417,Email > Paid Search > Paid Social,False,0.0
+418,Paid Search > Paid Search > Paid Search > Paid Social > Paid Social,True,137.7090879878445
+419,Paid Search > Affiliate > Paid Search,False,0.0
+420,Affiliate > Paid Search > Display > Affiliate > Affiliate,False,0.0
+421,Paid Search,False,0.0
+422,Email > Email > Paid Social,False,0.0
+423,Email > Paid Search > Email,False,0.0
+424,Paid Social,False,0.0
+425,Affiliate > Email > Paid Social,True,95.37057145414639
+426,Paid Social > Affiliate,False,0.0
+427,Display,False,0.0
+428,Display > Paid Search,False,0.0
+429,Paid Search > Email > Affiliate,True,86.18816034904721
+430,Email > Paid Social > Paid Search > Paid Social > Display,True,103.45328142535944
+431,Paid Social,False,0.0
+432,Paid Social > Affiliate > Email > Paid Search > Affiliate,False,0.0
+433,Paid Search > Email,True,100.06156354396693
+434,Paid Search,False,0.0
+435,Paid Social > Paid Search > Paid Search > Email,False,0.0
+436,Email > Paid Search > Paid Search,True,111.95831260958366
+437,Display > Paid Social,False,0.0
+438,Email > Paid Search,False,0.0
+439,Paid Social > Paid Search > Display > Affiliate,True,122.09609339679434
+440,Display > Paid Search,False,0.0
+441,Affiliate > Affiliate > Paid Search,False,0.0
+442,Paid Social > Paid Search > Paid Social > Affiliate,True,111.67555520670689
+443,Paid Social,False,0.0
+444,Affiliate > Paid Social > Paid Search > Paid Search > Affiliate,False,0.0
+445,Paid Search > Paid Social > Affiliate > Paid Social,False,0.0
+446,Paid Search > Paid Social > Display,False,0.0
+447,Display,False,0.0
+448,Paid Social > Affiliate,False,0.0
+449,Paid Search > Paid Social > Paid Search > Email,True,127.23689266841089
+450,Paid Search > Paid Social,False,0.0
+451,Paid Social > Paid Social,False,0.0
+452,Email > Paid Search > Affiliate > Paid Social,True,114.62201567821171
+453,Paid Search > Display > Paid Search,False,0.0
+454,Affiliate,False,0.0
+455,Email,False,0.0
+456,Paid Social > Paid Search > Paid Social > Paid Social,True,122.91765932958977
+457,Affiliate > Paid Search,True,87.57746090324
+458,Paid Search,False,0.0
+459,Paid Search > Paid Search > Paid Social > Paid Social > Paid Social,False,0.0
+460,Paid Search,True,94.14800101095267
+461,Affiliate > Affiliate,False,0.0
+462,Paid Social > Paid Social > Display > Display,False,0.0
+463,Paid Social > Display > Display,False,0.0
+464,Affiliate > Paid Search > Affiliate > Display > Paid Search,False,0.0
+465,Display,False,0.0
+466,Email,False,0.0
+467,Paid Search > Paid Social,True,111.37512612998162
+468,Paid Search,False,0.0
+469,Display > Paid Search > Affiliate > Paid Social > Paid Social,False,0.0
+470,Paid Social > Paid Search > Paid Social,True,104.63509601160763
+471,Paid Social > Display > Paid Search > Affiliate,False,0.0
+472,Affiliate > Display > Paid Search,False,0.0
+473,Display > Email > Paid Search,False,0.0
+474,Paid Search,False,0.0
+475,Paid Search > Email,False,0.0
+476,Paid Search > Paid Social > Paid Search > Email,True,145.5936001469355
+477,Paid Search > Paid Social,False,0.0
+478,Email > Paid Social > Paid Search > Paid Search > Affiliate,False,0.0
+479,Paid Social > Affiliate,True,87.98134339341857
+480,Affiliate > Affiliate > Paid Social > Paid Social > Paid Social,False,0.0
+481,Affiliate > Paid Search,False,0.0
+482,Paid Search,True,125.76113308038444
+483,Email,True,146.48959659411042
+484,Display > Display,False,0.0
+485,Paid Social > Paid Social > Paid Search > Paid Search > Paid Social,False,0.0
+486,Paid Social > Paid Search,False,0.0
+487,Paid Social > Paid Social,False,0.0
+488,Display > Paid Social > Email > Affiliate,False,0.0
+489,Display,False,0.0
+490,Paid Social > Email > Affiliate > Paid Social > Paid Search,False,0.0
+491,Display,False,0.0
+492,Email,False,0.0
+493,Email > Display > Display,False,0.0
+494,Paid Search > Paid Social > Paid Search > Display,False,0.0
+495,Paid Search > Paid Social > Email,True,86.5508061736861
+496,Affiliate > Display > Paid Search,False,0.0
+497,Email,False,0.0
+498,Paid Social > Paid Search > Paid Search > Email > Paid Search,True,131.06465615026855
+499,Display > Paid Social > Paid Social > Paid Social > Paid Social,False,0.0
+500,Paid Social > Email > Affiliate > Affiliate > Paid Search,True,92.64943370367666
+501,Paid Search > Paid Search > Display > Paid Social,False,0.0
+502,Paid Search > Paid Search,False,0.0
+503,Paid Search > Affiliate > Paid Search > Paid Search,False,0.0
+504,Paid Social,False,0.0
+505,Display,False,0.0
+506,Paid Social > Email,False,0.0
+507,Email > Paid Search > Paid Search > Paid Search > Email,False,0.0
+508,Email > Paid Search,False,0.0
+509,Paid Search > Paid Search > Paid Search > Display,False,0.0
+510,Paid Social > Paid Social > Display > Paid Social > Paid Social,False,0.0
+511,Display > Paid Search > Paid Social,False,0.0
+512,Email,False,0.0
+513,Paid Social > Paid Social > Paid Social > Paid Social,False,0.0
+514,Paid Social > Paid Search,False,0.0
+515,Display,False,0.0
+516,Paid Search,False,0.0
+517,Paid Search > Paid Search > Paid Search > Paid Search > Display,False,0.0
+518,Paid Search > Display > Paid Search > Email > Display,False,0.0
+519,Email > Affiliate > Paid Search,True,88.67481249274604
+520,Paid Social,False,0.0
+521,Display > Affiliate,False,0.0
+522,Paid Search > Paid Social > Paid Search > Paid Social,False,0.0
+523,Affiliate > Paid Social > Paid Social,False,0.0
+524,Paid Search > Paid Search > Paid Social > Paid Search,False,0.0
+525,Paid Search > Display > Paid Search > Affiliate,False,0.0
+526,Paid Search,False,0.0
+527,Display > Display > Email > Email > Paid Social,False,0.0
+528,Affiliate > Email > Email > Paid Social,False,0.0
+529,Paid Search > Paid Search,False,0.0
+530,Paid Social > Email > Paid Search > Paid Social > Email,False,0.0
+531,Email > Email,False,0.0
+532,Email > Paid Social > Email > Paid Search,True,116.91798464606919
+533,Email > Paid Search > Email > Paid Search > Email,False,0.0
+534,Email > Email > Paid Social > Paid Social > Display,False,0.0
+535,Paid Social > Paid Search,True,93.51176326775595
+536,Paid Social > Affiliate > Paid Social,False,0.0
+537,Paid Social > Display > Paid Social > Display > Display,False,0.0
+538,Email,False,0.0
+539,Paid Search,False,0.0
+540,Affiliate > Paid Social > Paid Social,False,0.0
+541,Paid Social > Paid Search > Email > Affiliate,False,0.0
+542,Paid Search > Paid Search > Affiliate > Affiliate > Paid Social,False,0.0
+543,Paid Social > Paid Search > Paid Search > Paid Search > Display,True,95.86890563402974
+544,Paid Social > Paid Search > Paid Search,False,0.0
+545,Email > Affiliate > Paid Search > Affiliate > Affiliate,False,0.0
+546,Email > Email,False,0.0
+547,Paid Search > Affiliate > Email,False,0.0
+548,Paid Social > Paid Search > Paid Social > Paid Social,False,0.0
+549,Paid Search > Paid Social > Paid Social,False,0.0
+550,Paid Search > Paid Social,False,0.0
+551,Paid Social > Email > Affiliate,True,128.49400984784975
+552,Paid Search > Paid Search > Paid Social,True,123.23686223875472
+553,Display > Paid Social > Email > Paid Social,True,86.99662990421591
+554,Email > Affiliate > Paid Search > Paid Social,False,0.0
+555,Paid Social > Email > Email,False,0.0
+556,Paid Search > Affiliate > Paid Search > Display > Paid Search,True,80.27259024667929
+557,Paid Social > Paid Search > Paid Social > Paid Social,False,0.0
+558,Affiliate > Email > Paid Search,True,143.93228077825958
+559,Paid Social > Affiliate > Affiliate,False,0.0
+560,Email,False,0.0
+561,Paid Search > Paid Search > Email > Paid Search,False,0.0
+562,Paid Social > Affiliate > Display > Paid Social,False,0.0
+563,Paid Social,False,0.0
+564,Display > Display,False,0.0
+565,Affiliate > Paid Search,False,0.0
+566,Email > Paid Social > Email > Paid Social > Paid Search,True,85.76995926199888
+567,Affiliate > Email > Paid Social,False,0.0
+568,Paid Social > Paid Search > Display,True,130.1635929709119
+569,Email > Display > Paid Search > Affiliate > Email,False,0.0
+570,Email > Display > Affiliate > Paid Social,False,0.0
+571,Paid Social > Affiliate,False,0.0
+572,Email > Paid Search > Paid Search > Display,False,0.0
+573,Paid Search > Paid Social > Display > Affiliate > Paid Search,False,0.0
+574,Paid Social > Email,False,0.0
+575,Paid Social > Email,False,0.0
+576,Paid Social > Display,False,0.0
+577,Display,False,0.0
+578,Paid Search > Email,False,0.0
+579,Paid Search > Email > Paid Search > Paid Social,False,0.0
+580,Paid Social > Display > Affiliate > Display,True,137.3760753674614
+581,Paid Social > Display > Email,False,0.0
+582,Paid Social,False,0.0
+583,Paid Social > Affiliate > Paid Search,True,124.99626350335072
+584,Affiliate > Paid Search > Paid Search > Paid Search,False,0.0
+585,Paid Social > Affiliate > Paid Search > Paid Social > Paid Social,False,0.0
+586,Paid Social > Paid Social,False,0.0
+587,Display > Paid Search,False,0.0
+588,Affiliate > Paid Search > Paid Search > Paid Social,False,0.0
+589,Paid Social > Paid Search > Paid Social,False,0.0
+590,Email > Paid Search,False,0.0
+591,Display > Paid Social > Display,False,0.0
+592,Paid Search,False,0.0
+593,Paid Search > Email > Display > Paid Search > Affiliate,False,0.0
+594,Display,False,0.0
+595,Paid Social > Email > Affiliate,True,102.10351344922638
+596,Paid Search > Affiliate > Paid Social > Email,False,0.0
+597,Paid Search > Display > Affiliate > Paid Search > Display,False,0.0
+598,Email > Paid Social > Paid Search > Paid Search > Paid Search,True,124.64530280942044
+599,Paid Search > Email,False,0.0
+600,Paid Social > Affiliate,False,0.0
+601,Paid Search > Email > Affiliate,False,0.0
+602,Email > Email > Paid Social > Email > Display,False,0.0
+603,Paid Search,False,0.0
+604,Paid Search > Paid Search > Paid Social,False,0.0
+605,Paid Search > Paid Search > Display > Email,True,81.98046139466803
+606,Paid Social,False,0.0
+607,Paid Social > Affiliate > Paid Search > Email,True,146.91023739322478
+608,Affiliate > Email > Paid Social,True,136.87614381735753
+609,Paid Search > Paid Social > Paid Social,False,0.0
+610,Email > Email > Email > Paid Search,False,0.0
+611,Display > Paid Social > Paid Social > Paid Search,True,121.14753506983205
+612,Paid Search,True,133.72551911866287
+613,Paid Social > Paid Social > Display > Paid Social,False,0.0
+614,Affiliate > Email,False,0.0
+615,Paid Social,False,0.0
+616,Paid Social > Paid Social > Paid Search > Paid Social,True,108.73090314888127
+617,Affiliate > Paid Search > Email > Paid Social,True,97.46837231571043
+618,Paid Search > Paid Search > Paid Search,False,0.0
+619,Paid Search > Paid Search,True,118.47713794839206
+620,Paid Social > Paid Social > Paid Search,True,145.89568308891728
+621,Paid Search > Paid Search,False,0.0
+622,Email,False,0.0
+623,Paid Search > Affiliate > Paid Search,False,0.0
+624,Paid Social > Paid Social > Affiliate > Paid Search > Affiliate,False,0.0
+625,Affiliate > Paid Search > Affiliate > Email,False,0.0
+626,Paid Search > Paid Social > Email > Paid Social,True,97.08833525599036
+627,Paid Search > Email,False,0.0
+628,Paid Search > Paid Search > Email > Paid Search > Email,False,0.0
+629,Paid Social > Email > Email,True,119.41948805095768
+630,Affiliate > Email > Paid Social,False,0.0
+631,Paid Search > Paid Search > Affiliate > Paid Search,False,0.0
+632,Paid Search,False,0.0
+633,Paid Social > Display > Affiliate > Display,True,134.36820734445033
+634,Paid Search > Affiliate > Paid Social,False,0.0
+635,Paid Search > Paid Search > Affiliate > Display,False,0.0
+636,Paid Search,False,0.0
+637,Paid Social,False,0.0
+638,Paid Search > Email,True,112.83934058804817
+639,Paid Search,False,0.0
+640,Paid Social > Display > Email > Email,False,0.0
+641,Email > Paid Search > Paid Search > Email,True,96.89054161826712
+642,Paid Search > Paid Social > Paid Search > Email > Display,False,0.0
+643,Paid Social,False,0.0
+644,Paid Social > Email,True,148.5470267710756
+645,Display > Email > Paid Search > Display,True,134.20924841141482
+646,Email,True,85.56538941646592
+647,Paid Search > Affiliate > Display > Email,True,129.62611633151326
+648,Affiliate > Paid Search > Paid Social > Paid Search,False,0.0
+649,Paid Social > Email,False,0.0
+650,Paid Search > Paid Search > Display > Email,False,0.0
+651,Paid Search > Paid Search > Paid Search,False,0.0
+652,Email > Email > Paid Search > Paid Search,False,0.0
+653,Affiliate > Display > Paid Social > Display > Affiliate,False,0.0
+654,Email > Affiliate,False,0.0
+655,Paid Search > Email,False,0.0
+656,Email > Paid Social > Email > Paid Search > Paid Search,True,121.84455384410268
+657,Paid Search > Affiliate > Paid Social > Paid Social > Paid Social,True,131.21389108011633
+658,Paid Social > Paid Search > Affiliate,False,0.0
+659,Display > Affiliate > Paid Social,False,0.0
+660,Email > Paid Search > Paid Search > Paid Search,False,0.0
+661,Display > Paid Social,False,0.0
+662,Paid Social > Paid Social > Affiliate > Display,False,0.0
+663,Affiliate,False,0.0
+664,Paid Search > Paid Search > Paid Social > Paid Search > Paid Search,False,0.0
+665,Affiliate > Display,False,0.0
+666,Email,False,0.0
+667,Paid Search > Affiliate > Paid Social > Paid Search,False,0.0
+668,Email > Paid Social > Email > Paid Search,False,0.0
+669,Paid Search > Paid Search > Paid Social > Paid Social > Paid Social,False,0.0
+670,Paid Search > Paid Social,True,128.22279055921845
+671,Paid Social > Affiliate > Paid Search > Paid Search,False,0.0
+672,Display > Display > Paid Search > Display > Paid Social,False,0.0
+673,Affiliate > Paid Search > Display,False,0.0
+674,Email,False,0.0
+675,Paid Search,True,121.89699423302864
+676,Paid Social > Paid Search > Paid Search > Paid Social > Paid Search,True,144.1218378382711
+677,Affiliate > Affiliate > Paid Search,False,0.0
+678,Email > Email,True,93.19920550441907
+679,Email > Affiliate > Email,False,0.0
+680,Affiliate,False,0.0
+681,Display > Paid Social,True,115.50639242925743
+682,Affiliate,False,0.0
+683,Paid Search > Paid Search > Paid Search > Email > Display,True,100.18229974673281
+684,Paid Search > Paid Search > Paid Social,False,0.0
+685,Paid Social > Paid Social,False,0.0
+686,Paid Search > Affiliate > Display > Affiliate,False,0.0
+687,Affiliate > Paid Social > Paid Search > Paid Search,True,86.67474172280022
+688,Paid Social > Email > Display > Email,True,132.35311215037228
+689,Paid Search > Paid Search,False,0.0
+690,Paid Search > Display,False,0.0
+691,Paid Search > Display,False,0.0
+692,Paid Search > Email > Paid Social > Paid Social,True,116.28129930916157
+693,Paid Search > Paid Search,False,0.0
+694,Paid Search,False,0.0
+695,Affiliate > Email > Affiliate > Paid Search,True,118.93529169069222
+696,Paid Social > Display,False,0.0
+697,Affiliate > Paid Social,False,0.0
+698,Paid Social > Paid Search > Display,True,101.61239419521034
+699,Paid Search > Paid Search,False,0.0
+700,Paid Search > Paid Social > Paid Social,False,0.0
+701,Display > Affiliate > Paid Search,False,0.0
+702,Email,False,0.0
+703,Email > Display > Paid Social > Paid Social,False,0.0
+704,Paid Search > Email > Paid Search > Paid Search,True,93.35090101259027
+705,Email > Paid Social > Paid Search > Paid Social > Paid Social,False,0.0
+706,Email > Paid Social > Paid Social > Affiliate,False,0.0
+707,Paid Social > Paid Search > Affiliate > Paid Social > Paid Search,False,0.0
+708,Email > Paid Search > Paid Search,True,121.97332296590083
+709,Affiliate > Affiliate,False,0.0
+710,Email,False,0.0
+711,Email > Paid Search > Paid Search,False,0.0
+712,Paid Search,False,0.0
+713,Display > Email > Display > Paid Social,False,0.0
+714,Paid Social > Paid Search > Affiliate > Paid Search,True,96.9871830068519
+715,Paid Social > Paid Social > Affiliate,False,0.0
+716,Paid Social > Paid Social,False,0.0
+717,Paid Search > Paid Social,False,0.0
+718,Display,False,0.0
+719,Paid Social > Paid Search > Paid Search > Paid Search > Paid Social,False,0.0
+720,Paid Social > Email > Paid Social > Email,False,0.0
+721,Paid Social > Email > Email > Paid Social > Paid Social,False,0.0
+722,Email > Paid Search,False,0.0
+723,Paid Search,False,0.0
+724,Paid Search > Paid Social > Paid Social > Paid Search > Affiliate,False,0.0
+725,Paid Search > Display,False,0.0
+726,Paid Social > Paid Search > Email > Paid Social > Affiliate,False,0.0
+727,Paid Search,False,0.0
+728,Affiliate > Paid Search,False,0.0
+729,Paid Search > Paid Search > Email > Email > Paid Search,False,0.0
+730,Paid Social > Affiliate > Display > Display > Paid Social,False,0.0
+731,Paid Search > Email > Paid Search > Paid Social > Paid Search,True,96.24563224688515
+732,Email > Display > Paid Search,False,0.0
+733,Paid Social > Email,False,0.0
+734,Paid Search > Paid Social > Paid Search > Display > Affiliate,False,0.0
+735,Paid Social > Affiliate > Paid Search > Paid Search,False,0.0
+736,Paid Social > Paid Social > Paid Search,False,0.0
+737,Paid Search > Paid Search,False,0.0
+738,Display > Paid Social,False,0.0
+739,Paid Social > Display > Email > Paid Social,True,82.45635361459657
+740,Affiliate > Display > Affiliate > Affiliate,True,135.42931028537518
+741,Display > Paid Search,False,0.0
+742,Display > Display > Email,False,0.0
+743,Affiliate > Paid Social > Paid Social,False,0.0
+744,Paid Social > Paid Social,False,0.0
+745,Affiliate > Affiliate > Email > Paid Social > Email,False,0.0
+746,Email > Email > Display > Email > Display,False,0.0
+747,Email > Paid Search > Display > Email,True,137.1449950803079
+748,Email > Display > Paid Social,False,0.0
+749,Email > Paid Search > Email > Email > Email,False,0.0
+750,Display > Email > Paid Search,False,0.0
