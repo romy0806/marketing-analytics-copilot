@@ -86,9 +86,12 @@ st.markdown(
 
 with st.sidebar:
     st.markdown("## Workspace controls")
-    st.caption("Add the datasets available for this analysis. Optional inputs unlock additional methods.")
-    with st.expander("1 · Campaign performance", expanded=True):
-        st.caption("Required for KPIs, channel analysis, MMM, Copilot, and reports.")
+    st.caption("Set the analysis view first, then add data only when you need to replace the demo.")
+    filter_panel = st.container(border=True)
+    st.markdown("### Data sources")
+    st.caption("Optional uploads replace the synthetic demonstration datasets.")
+    with st.expander("1 · Campaign performance"):
+        st.caption("Required for KPIs, channel analysis, MMM, Decision Copilot, and reports.")
         campaign_uploads = st.file_uploader(
             "Campaign CSV files", type=["csv"], accept_multiple_files=True,
             key="campaign_uploads",
@@ -133,6 +136,23 @@ campaign_source = "Uploaded data" if campaign_uploads else "Synthetic demo"
 journey_source = "Uploaded data" if journey_upload else "Synthetic demo"
 experiment_source = "Uploaded data" if experiment_upload else "Synthetic demo"
 
+min_date, max_date = campaigns.date.min().date(), campaigns.date.max().date()
+with filter_panel:
+    st.markdown("### Analysis view")
+    st.caption(f"Campaign source: {campaign_source}")
+    date_range = st.date_input(
+        "Reporting period",
+        (min_date, max_date),
+        min_value=min_date,
+        max_value=max_date,
+    )
+    channels = st.multiselect(
+        "Channels",
+        sorted(campaigns.channel.unique()),
+        default=sorted(campaigns.channel.unique()),
+    )
+    st.caption("These filters update every KPI, chart, model, and report.")
+
 st.markdown(
     '<div class="source-strip">'
     f'<span>Campaigns: <strong>{campaign_source}</strong></span>'
@@ -142,9 +162,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-min_date, max_date = campaigns.date.min().date(), campaigns.date.max().date()
-date_range = st.sidebar.date_input("Reporting period", (min_date, max_date), min_value=min_date, max_value=max_date)
-channels = st.sidebar.multiselect("Channels", sorted(campaigns.channel.unique()), default=sorted(campaigns.channel.unique()))
 if len(date_range) == 2:
     campaigns = campaigns[campaigns.date.dt.date.between(date_range[0], date_range[1])]
 campaigns = campaigns[campaigns.channel.isin(channels)]
@@ -152,7 +169,6 @@ if campaigns.empty:
     st.warning("No rows match the selected filters."); st.stop()
 
 kpis = calculate_kpis(campaigns)
-cols = st.columns(6)
 cards = [
     ("Media spend", f"${kpis['spend']:,.0f}", "Investment in selected channels"),
     ("Measured revenue", f"${kpis['revenue']:,.0f}", "Revenue linked to selected activity"),
@@ -161,8 +177,15 @@ cards = [
     ("CTR", f"{kpis['ctr']:.2%}", "Clicks as a share of impressions"),
     ("CVR", f"{kpis['cvr']:.2%}", "Conversions as a share of clicks"),
 ]
-for column, (label, value, help_text) in zip(cols, cards):
-    kpi_card(column, label, value, help_text)
+cards_html = "".join(
+    '<div class="kpi-card">'
+    f'<div class="kpi-label">{label}</div>'
+    f'<div class="kpi-value">{value}</div>'
+    f'<div class="kpi-help">{help_text}</div>'
+    "</div>"
+    for label, value, help_text in cards
+)
+st.markdown(f'<div class="kpi-grid">{cards_html}</div>', unsafe_allow_html=True)
 
 st.markdown("<div style='height:1rem'></div>", unsafe_allow_html=True)
 
@@ -172,7 +195,7 @@ with overview:
     weekly = weekly_performance(campaigns)
     trend = px.line(weekly, x="week", y="roas", markers=True, title="Weekly return on ad spend")
     trend.update_traces(line=dict(color="#7C4D9E", width=3), marker=dict(size=7, color="#F28C68"))
-    st.plotly_chart(style_chart(trend, ".2f"), use_container_width=True)
+    st.plotly_chart(style_chart(trend, ".2f"), width="stretch")
     st.markdown(f'<div class="insight-panel"><strong>Decision brief</strong><br>{deterministic_brief(campaigns)}</div>', unsafe_allow_html=True)
 with channel_tab:
     section_header("Portfolio view", "Channel efficiency", "Compare observed return and scale before investigating campaign-level drivers.")
@@ -180,9 +203,9 @@ with channel_tab:
     left, right = st.columns(2)
     roas_chart = px.bar(performance, x="channel", y="roas", color="roas", color_continuous_scale=["#FCE4D6", "#C8557D"], title="Observed ROAS by channel")
     scale_chart = px.scatter(performance, x="spend", y="revenue", size="conversions", color="channel", color_discrete_sequence=["#7C4D9E", "#F28C68", "#C8557D", "#E9B44C", "#64748B"], title="Investment scale and measured revenue")
-    left.plotly_chart(style_chart(roas_chart, ".2f"), use_container_width=True)
-    right.plotly_chart(style_chart(scale_chart, "$,.0f"), use_container_width=True)
-    st.dataframe(performance.style.format({"spend": "${:,.0f}", "revenue": "${:,.0f}", "roas": "{:.2f}x", "cpa": "${:,.2f}"}), use_container_width=True)
+    left.plotly_chart(style_chart(roas_chart, ".2f"), width="stretch")
+    right.plotly_chart(style_chart(scale_chart, "$,.0f"), width="stretch")
+    st.dataframe(performance.style.format({"spend": "${:,.0f}", "revenue": "${:,.0f}", "roas": "{:.2f}x", "cpa": "${:,.2f}"}), width="stretch")
 with measurement_tab:
     section_header("Measurement lab", "Marketing mix and journey attribution", "Triangulate aggregate contribution and measured customer journeys without confusing attribution with causality.")
     st.markdown("#### Marketing mix model")
@@ -200,7 +223,7 @@ with measurement_tab:
         kpi_card(a, "Validation fit", f"{mmm['holdout_r2']:.2f}", "Later-period performance explained")
         kpi_card(b, "Validation error", f"{mmm['holdout_mape']:.1%}", "Average error in the holdout period")
         contribution_chart = px.bar(mmm["contributions"], x="channel", y="contribution_share", color="estimated_roas", color_continuous_scale=["#FCE4D6", "#C8557D"], title="Estimated channel contribution")
-        st.plotly_chart(style_chart(contribution_chart, ".0%"), use_container_width=True)
+        st.plotly_chart(style_chart(contribution_chart, ".0%"), width="stretch")
     st.markdown("#### Multi-touch attribution comparison")
     st.caption(f"Data source: {journey_source}")
     st.caption("Compare heuristic and algorithmic journey attribution. Model disagreement is a diagnostic—not a reason to choose the most favorable answer.")
@@ -208,9 +231,9 @@ with measurement_tab:
     selected_model = st.selectbox("Attribution model", sorted(mta.model.unique()))
     selected = mta[mta.model == selected_model]
     attribution_chart = px.bar(selected, x="channel", y="credit_share", color="channel", color_discrete_sequence=["#7C4D9E", "#F28C68", "#C8557D", "#E9B44C", "#64748B"], title=f"{selected_model.replace('_', ' ').title()} credit share")
-    st.plotly_chart(style_chart(attribution_chart, ".0%"), use_container_width=True)
+    st.plotly_chart(style_chart(attribution_chart, ".0%"), width="stretch")
     with st.expander("Compare every model"):
-        st.dataframe(mta.pivot(index="channel", columns="model", values="credit_share").style.format("{:.1%}"), use_container_width=True)
+        st.dataframe(mta.pivot(index="channel", columns="model", values="credit_share").style.format("{:.1%}"), width="stretch")
     st.warning("MMM and MTA estimate contribution from observational data. Use geo tests, holdouts, or randomized experiments to validate incrementality before major budget changes.")
 with experiment_tab:
     section_header("Learning agenda", "Experiment readout", "Separate directional movement from statistically reliable evidence before recommending scale.")

@@ -10,15 +10,31 @@
 }
 
 .stApp { background: var(--canvas); color: var(--ink); }
-.block-container { max-width: 1480px; padding: 2.2rem 3rem 4rem; }
+.block-container { width: 100%; max-width: 1600px; padding: 4.5rem 1.5rem 4rem; }
 html, body, [class*="css"] { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 p, label, .stCaption { font-size: 1rem !important; line-height: 1.55; }
 
-section[data-testid="stSidebar"] { background: #2d1b3d; border-right: 0; }
+section[data-testid="stSidebar"] {
+  background: #2d1b3d;
+  border-right: 0;
+}
+
+section[data-testid="stSidebar"][aria-expanded="true"] {
+  width: 320px !important;
+  min-width: 320px !important;
+  max-width: 320px !important;
+}
+
+section[data-testid="stSidebar"][aria-expanded="false"] {
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 0 !important;
+}
 section[data-testid="stSidebar"] * { color: #f8f3fa !important; }
 section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {
-  padding: 1.75rem 1.15rem 2rem;
+  padding: 1.25rem 1.15rem 2rem;
 }
+section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] { gap: .7rem; }
 section[data-testid="stSidebar"] label { font-weight: 650; }
 section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] {
   background: #43295a; border: 1px dashed #d6a5ef; border-radius: 12px;
@@ -42,7 +58,7 @@ section[data-testid="stSidebar"] [data-testid="stDateInputField"] svg {
 section[data-testid="stSidebar"] div[data-testid="stExpander"] {
   background: #43295a;
   border: 1px solid #68477e;
-  margin-bottom: .75rem;
+  margin-bottom: .35rem;
   overflow: hidden;
 }
 section[data-testid="stSidebar"] div[data-testid="stExpander"] summary {
@@ -50,6 +66,11 @@ section[data-testid="stSidebar"] div[data-testid="stExpander"] summary {
 }
 section[data-testid="stSidebar"] div[data-testid="stExpander"] summary:hover {
   background: #54366d;
+}
+section[data-testid="stSidebar"] div[data-testid="stVerticalBlockBorderWrapper"] {
+  background: #382249;
+  border-color: #68477e !important;
+  border-radius: 14px;
 }
 section[data-testid="stSidebar"] .stDownloadButton > button,
 section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button {
@@ -62,19 +83,23 @@ section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button *
 }
 
 .hero { background: linear-gradient(125deg, #2d1b3d 0%, #6d3f72 55%, #e76f51 100%);
-  border-radius: 22px; padding: 2.2rem 2.5rem; color: white; margin-bottom: 1.6rem;
+  border-radius: 22px; padding: clamp(1.5rem, 2vw, 2.2rem) clamp(1.5rem, 2.3vw, 2.5rem);
+  color: white; margin-bottom: 1.35rem;
   box-shadow: 0 18px 45px rgba(16, 42, 67, .18); }
 .hero-eyebrow { color: #ffd6c9; font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
-.hero h1 { color: white; font-size: 2.8rem; line-height: 1.08; margin: .55rem 0 .6rem; letter-spacing: -.04em; }
+.hero h1 { color: white; font-size: clamp(2rem, 3vw, 2.8rem); line-height: 1.08;
+  margin: .55rem 0 .6rem; letter-spacing: -.04em; overflow-wrap: anywhere; }
 .hero p { color: #f8eefa; font-size: 1.12rem !important; max-width: 850px; margin: 0; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.3rem; }
 .hero-pill { border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.09);
   border-radius: 999px; padding: .42rem .78rem; font-size: .8rem; font-weight: 700; }
 
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .7rem; }
 .kpi-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
-  padding: 1.15rem 1.2rem; min-height: 126px; box-shadow: 0 5px 18px rgba(16,42,67,.06); }
+  padding: 1rem; min-height: 122px; min-width: 0; box-shadow: 0 5px 18px rgba(16,42,67,.06); }
 .kpi-label { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; font-weight: 800; }
-.kpi-value { color: var(--ink); font-size: 1.78rem; font-weight: 780; letter-spacing: -.035em; margin-top: .42rem; }
+.kpi-value { color: var(--ink); font-size: clamp(1.35rem, 1.55vw, 1.72rem); font-weight: 780;
+  letter-spacing: -.035em; margin-top: .42rem; white-space: nowrap; }
 .kpi-help { color: var(--muted); font-size: .78rem; margin-top: .2rem; }
 
 .section-kicker { color: var(--teal); text-transform: uppercase; letter-spacing: .12em; font-weight: 800; font-size: .74rem; }
@@ -83,16 +108,31 @@ section[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button *
 .insight-panel { border-left: 5px solid var(--teal); background: #fff0e8; border-radius: 0 14px 14px 0;
   padding: 1rem 1.2rem; color: #713b2e; font-size: 1rem; line-height: 1.55; }
 
-button[data-baseweb="tab"] { font-size: .97rem !important; font-weight: 700; padding: .9rem 1rem; }
+div[data-baseweb="tab-list"] { overflow-x: auto; scrollbar-width: thin; }
+button[data-baseweb="tab"] { flex: 0 0 auto; white-space: nowrap; font-size: .92rem !important;
+  font-weight: 700; padding: .8rem .75rem; }
 button[data-baseweb="tab"][aria-selected="true"] { color: var(--teal) !important; }
-[data-testid="stDataFrame"] { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+[data-testid="stDataFrame"] { max-width: 100%; border: 1px solid var(--line);
+  border-radius: 14px; overflow-x: auto; }
+[data-testid="stPlotlyChart"] { max-width: 100%; overflow: hidden; }
 .stButton > button, .stDownloadButton > button { border-radius: 10px; font-weight: 750; min-height: 44px; }
 div[data-testid="stExpander"] { background: white; border: 1px solid var(--line); border-radius: 12px; }
 
 @media (max-width: 900px) {
-  .block-container { padding: 1.2rem 1rem 3rem; }
+  .block-container { padding: 4.5rem 1rem 3rem; }
   .hero { padding: 1.5rem; }
   .hero h1 { font-size: 2.1rem; }
+  div[data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
+    flex: 1 1 320px !important;
+    min-width: 0 !important;
+  }
+}
+@media (max-width: 560px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+  .hero-meta { display: grid; }
+  .hero-pill { width: fit-content; }
+  .stButton > button, .stDownloadButton > button { width: 100%; }
 }
 .source-strip {
   display: flex;
