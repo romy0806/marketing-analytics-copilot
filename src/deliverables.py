@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from io import BytesIO
+from math import ceil
 
 import pandas as pd
 from pptx import Presentation
@@ -15,12 +16,7 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import letter
 from reportlab.pdfgen.canvas import Canvas
 
-from src.analytics import (
-    calculate_kpis,
-    channel_performance,
-    deterministic_brief,
-    weekly_performance,
-)
+from src.analytics import calculate_kpis, channel_performance, deterministic_brief
 from src.communication import TERMINOLOGY
 
 PLUM = RGBColor(45, 27, 61)
@@ -43,21 +39,22 @@ class DeliveryContent:
     caveats: tuple[str, ...]
     kpis: dict[str, float]
     channel_rows: tuple[tuple[str, float], ...]
-    weekly_rows: tuple[tuple[str, float], ...]
+    trend_granularity: str
+    trend_rows: tuple[tuple[str, float], ...]
 
 
 def build_delivery_content(
     frame: pd.DataFrame,
     organization: str = "Marketing Performance Demo",
-    cadence: str = "Monthly",
+    trend_granularity: str = "Auto",
 ) -> DeliveryContent:
     kpis = calculate_kpis(frame)
     channels = channel_performance(frame)
-    weekly = weekly_performance(frame)
+    resolved_granularity, trend = _reporting_trend(frame, trend_granularity)
     best, lowest = channels.iloc[0], channels.iloc[-1]
     start, end = frame.date.min().date(), frame.date.max().date()
     return DeliveryContent(
-        title=f"{cadence} Marketing Performance Review",
+        title="Marketing Performance Review",
         organization=organization,
         reporting_period=f"{start} to {end}",
         executive_summary=deterministic_brief(frame),
@@ -77,11 +74,45 @@ def build_delivery_content(
         ),
         kpis=kpis,
         channel_rows=tuple((str(row.channel), float(row.roas)) for row in channels.itertuples()),
-        weekly_rows=tuple(
-            (row.week.strftime("%b %d"), float(row.roas))
-            for row in weekly.iloc[::4].itertuples()
-        ),
+        trend_granularity=resolved_granularity,
+        trend_rows=tuple((str(row.period_label), float(row.roas)) for row in trend.itertuples()),
     )
+
+
+def _reporting_trend(frame: pd.DataFrame, requested: str) -> tuple[str, pd.DataFrame]:
+    allowed = {"Auto", "Daily", "Weekly", "Monthly"}
+    if requested not in allowed:
+        raise ValueError(f"Trend granularity must be one of: {', '.join(sorted(allowed))}.")
+
+    start, end = frame.date.min().date(), frame.date.max().date()
+    observed_days = (end - start).days + 1
+    resolved = requested
+    if requested == "Auto":
+        resolved = (
+            "Daily" if observed_days <= 31 else "Weekly" if observed_days <= 120 else "Monthly"
+        )
+
+    if resolved == "Daily":
+        period = frame.date.dt.normalize()
+        label_format = "%b %d"
+    elif resolved == "Weekly":
+        period = frame.date.dt.to_period("W").dt.start_time
+        label_format = "%b %d"
+    else:
+        period = frame.date.dt.to_period("M").dt.start_time
+        label_format = "%b %Y"
+
+    trend = (
+        frame.assign(period=period)
+        .groupby("period", as_index=False)
+        .agg(spend=("spend", "sum"), revenue=("revenue", "sum"))
+    )
+    trend["roas"] = trend.apply(
+        lambda row: float(row.revenue / row.spend) if row.spend else 0.0,
+        axis=1,
+    )
+    trend["period_label"] = trend.period.dt.strftime(label_format)
+    return resolved, trend
 
 
 def render_pptx(content: DeliveryContent) -> bytes:
@@ -108,7 +139,9 @@ def _blank_slide(deck: Presentation, title: str, number: int):
     accent.fill.fore_color.rgb = APRICOT
     accent.line.fill.background()
     _text(slide, title, 0.65, 0.42, 11.7, 0.55, 28, INK, bold=True)
-    _text(slide, f"{number:02d}", 12.05, 0.48, 0.55, 0.3, 11, MUTED, bold=True, align=PP_ALIGN.RIGHT)
+    _text(
+        slide, f"{number:02d}", 12.05, 0.48, 0.55, 0.3, 11, MUTED, bold=True, align=PP_ALIGN.RIGHT
+    )
     return slide
 
 
@@ -116,15 +149,28 @@ def _title_slide(deck: Presentation, content: DeliveryContent) -> None:
     slide = deck.slides.add_slide(deck.slide_layouts[6])
     slide.background.fill.solid()
     slide.background.fill.fore_color.rgb = PLUM
-    band = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(9.8), 0, Inches(3.533), deck.slide_height)
+    band = slide.shapes.add_shape(
+        MSO_SHAPE.RECTANGLE, Inches(9.8), 0, Inches(3.533), deck.slide_height
+    )
     band.fill.solid()
     band.fill.fore_color.rgb = APRICOT
     band.line.fill.background()
-    _text(slide, "MARKETING MEASUREMENT", 0.85, 0.72, 6.5, 0.3, 12, RGBColor(255, 214, 201), bold=True)
+    _text(
+        slide, "MARKETING MEASUREMENT", 0.85, 0.72, 6.5, 0.3, 12, RGBColor(255, 214, 201), bold=True
+    )
     _text(slide, content.title, 0.85, 1.65, 8.1, 1.55, 34, WHITE, bold=True)
     _text(slide, content.organization, 0.85, 4.3, 7.4, 0.45, 20, WHITE, bold=True)
     _text(slide, content.reporting_period, 0.85, 4.85, 7.4, 0.35, 15, RGBColor(232, 220, 235))
-    _text(slide, "Prepared with Marketing Analytics Copilot", 0.85, 6.6, 7.4, 0.3, 11, RGBColor(232, 220, 235))
+    _text(
+        slide,
+        "Prepared with Marketing Analytics Copilot",
+        0.85,
+        6.6,
+        7.4,
+        0.3,
+        11,
+        RGBColor(232, 220, 235),
+    )
 
 
 def _scorecard_slide(deck: Presentation, content: DeliveryContent) -> None:
@@ -146,13 +192,21 @@ def _scorecard_slide(deck: Presentation, content: DeliveryContent) -> None:
 
 
 def _trend_slide(deck: Presentation, content: DeliveryContent) -> None:
-    slide = _blank_slide(deck, "Return remained resilient across the reporting period", 3)
+    slide = _blank_slide(
+        deck,
+        f"ROAS trend shown at {content.trend_granularity.lower()} granularity",
+        3,
+    )
     data = ChartData()
-    data.categories = [row[0] for row in content.weekly_rows]
-    data.add_series("ROAS", [row[1] for row in content.weekly_rows])
+    data.categories = [row[0] for row in content.trend_rows]
+    data.add_series("ROAS", [row[1] for row in content.trend_rows])
     chart = slide.shapes.add_chart(
         XL_CHART_TYPE.LINE_MARKERS,
-        Inches(0.75), Inches(1.35), Inches(11.85), Inches(4.75), data,
+        Inches(0.75),
+        Inches(1.35),
+        Inches(11.85),
+        Inches(4.75),
+        data,
     ).chart
     chart.has_legend = False
     chart.value_axis.has_major_gridlines = True
@@ -163,7 +217,9 @@ def _trend_slide(deck: Presentation, content: DeliveryContent) -> None:
     series.format.line.width = Pt(2.5)
     series.marker.format.fill.solid()
     series.marker.format.fill.fore_color.rgb = APRICOT
-    _footer(slide, "Observed ROAS is descriptive; validate major budget shifts with controlled tests.")
+    _footer(
+        slide, "Observed ROAS is descriptive; validate major budget shifts with controlled tests."
+    )
 
 
 def _channel_slide(deck: Presentation, content: DeliveryContent) -> None:
@@ -173,7 +229,11 @@ def _channel_slide(deck: Presentation, content: DeliveryContent) -> None:
     data.add_series("ROAS", [row[1] for row in content.channel_rows])
     chart = slide.shapes.add_chart(
         XL_CHART_TYPE.BAR_CLUSTERED,
-        Inches(0.7), Inches(1.35), Inches(7.35), Inches(4.9), data,
+        Inches(0.7),
+        Inches(1.35),
+        Inches(7.35),
+        Inches(4.9),
+        data,
     ).chart
     chart.has_legend = False
     chart.value_axis.has_major_gridlines = True
@@ -241,7 +301,11 @@ def render_pdf(content: DeliveryContent) -> bytes:
     canvas.setFont("Helvetica-Bold", 18)
     canvas.drawString(48, height - 54, content.title)
     canvas.setFont("Helvetica", 10)
-    canvas.drawString(48, height - 78, f"{content.organization} | {content.reporting_period}")
+    canvas.drawString(
+        48,
+        height - 78,
+        f"{content.organization} | {content.reporting_period} | {content.trend_granularity} trend",
+    )
     y = height - 145
     sections = [
         ("Executive summary", [content.executive_summary]),
@@ -251,6 +315,11 @@ def render_pdf(content: DeliveryContent) -> bytes:
         ("Plain-language glossary", tuple(f"{key}: {value}" for key, value in TERMINOLOGY.items())),
     ]
     for heading, items in sections:
+        if heading == "What happened":
+            if y < 235:
+                canvas.showPage()
+                y = height - 60
+            y = _draw_pdf_trend(canvas, content, y)
         if y < 130:
             canvas.showPage()
             y = height - 60
@@ -267,6 +336,58 @@ def render_pdf(content: DeliveryContent) -> bytes:
             y -= 5
     canvas.save()
     return output.getvalue()
+
+
+def _draw_pdf_trend(canvas: Canvas, content: DeliveryContent, y: float) -> float:
+    rows = content.trend_rows
+    canvas.setFillColor(HexColor("#2D1B3D"))
+    canvas.setFont("Helvetica-Bold", 12)
+    canvas.drawString(48, y, f"ROAS trend ({content.trend_granularity.lower()})")
+
+    chart_left, chart_bottom = 62, y - 158
+    chart_width, chart_height = 492, 118
+    values = [value for _, value in rows]
+    minimum, maximum = min(values), max(values)
+    spread = maximum - minimum
+    padding = spread * 0.12 if spread else max(maximum * 0.08, 0.1)
+    lower, upper = minimum - padding, maximum + padding
+
+    canvas.setStrokeColor(HexColor("#E4DCE7"))
+    canvas.setLineWidth(0.6)
+    for index in range(4):
+        grid_y = chart_bottom + index * chart_height / 3
+        canvas.line(chart_left, grid_y, chart_left + chart_width, grid_y)
+
+    def point(index: int, value: float) -> tuple[float, float]:
+        x = chart_left if len(rows) == 1 else chart_left + index * chart_width / (len(rows) - 1)
+        scaled = (value - lower) / (upper - lower) if upper != lower else 0.5
+        return x, chart_bottom + scaled * chart_height
+
+    path = canvas.beginPath()
+    for index, (_, value) in enumerate(rows):
+        x, point_y = point(index, value)
+        path.moveTo(x, point_y) if index == 0 else path.lineTo(x, point_y)
+    canvas.setStrokeColor(HexColor("#6D3F72"))
+    canvas.setLineWidth(2)
+    canvas.drawPath(path, stroke=1, fill=0)
+
+    canvas.setFillColor(HexColor("#E76F51"))
+    for index, (_, value) in enumerate(rows):
+        x, point_y = point(index, value)
+        canvas.circle(x, point_y, 2.4, stroke=0, fill=1)
+
+    label_step = max(1, ceil(len(rows) / 6))
+    canvas.setFillColor(HexColor("#766B7A"))
+    canvas.setFont("Helvetica", 7)
+    for index, (label, _) in enumerate(rows):
+        if index % label_step == 0 or index == len(rows) - 1:
+            x, _ = point(index, values[index])
+            canvas.drawCentredString(x, chart_bottom - 12, label)
+
+    canvas.setFont("Helvetica", 7)
+    canvas.drawRightString(chart_left - 5, chart_bottom - 1, f"{lower:.2f}x")
+    canvas.drawRightString(chart_left - 5, chart_bottom + chart_height - 2, f"{upper:.2f}x")
+    return chart_bottom - 30
 
 
 def _wrap(text: str, length: int) -> list[str]:
