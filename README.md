@@ -1,53 +1,142 @@
 # Marketing Analytics Copilot — Community Edition
 
-An upload-only portfolio application for exploring campaign performance, MMM, multi-touch attribution, experiments, and evidence-grounded decision support using synthetic data or validated CSV files.
+[**Launch Live Demo**](https://marketing-analytics-copilot.streamlit.app)
 
-This distribution intentionally excludes client workspaces, live marketing connectors, stored credentials, scheduled synchronization, private report approvals, and consulting operations.
+A production-style marketing measurement application for analyzing campaign performance, marketing mix, multi-touch attribution, experiments, and budget scenarios using synthetic data or validated CSV uploads.
 
-Uploads support up to five CSV files, 25 MB per file, and 250,000 combined rows at the daily `date × channel × campaign` grain. Larger or event-level datasets should be aggregated before use.
+The objective is to help marketers compare channel performance, evaluate measurement evidence, identify opportunities, and convert analysis into client-ready PDF and PowerPoint reports.
+
+## Key capabilities
+
+* Campaign KPIs with dynamic date and channel filters
+* Marketing mix modeling with adstock, saturation, seasonality, and holdout validation
+* Seven multi-touch attribution methods, including Markov and Shapley
+* Statistical control-versus-variant experiment evaluation
+* Deterministic budget simulations and decision support
+* Adaptive daily, weekly, and monthly trend reporting
+* Branded PDF and PowerPoint exports
+* Validated CSV ingestion and automated testing
 
 ## Data inputs
 
 The application keeps three analytical inputs separate so every result has a traceable source:
 
-- **Campaign performance:** `date`, `channel`, `campaign`, `impressions`, `clicks`, `spend`, `conversions`, `revenue`. Powers KPIs, channel analysis, MMM, Decision Copilot scenarios, and exports.
-- **Customer journeys:** `journey_id`, `path`, `converted`, `revenue`. Paths use `>` between ordered channels. Powers first-touch, last-touch, linear, position-based, time-decay, Markov, and Shapley attribution.
-- **Experiment results:** `experiment`, `control_users`, `control_conversions`, `variant_users`, `variant_conversions`. Powers lift and statistical-significance readouts.
+* **Campaign performance:** `date`, `channel`, `campaign`, `impressions`, `clicks`, `spend`, `conversions`, `revenue`
+* **Customer journeys:** `journey_id`, `path`, `converted`, `revenue`
+* **Experiment results:** `experiment`, `control_users`, `control_conversions`, `variant_users`, `variant_conversions`
 
-Campaign data is the core input; journey and experiment files are optional. When an input is omitted, the corresponding section is explicitly labeled as synthetic demonstration data. Downloadable templates are available inside the app.
+Campaign data powers KPIs, channel analysis, marketing mix modeling, budget scenarios, and reports. Journey data enables multi-touch attribution, while experiment data enables lift and statistical-significance analysis.
 
-Each input panel provides one realistic sample CSV that serves as both the schema example and the end-to-end evaluation dataset. The campaign sample contains 180 days of daily channel performance, the journey sample contains 750 ordered customer paths, and the experiment sample contains aggregated control-versus-variant results.
+Campaign data is the core input. Journey and experiment files are optional. If an input is not uploaded, the corresponding analysis is clearly labeled as synthetic demonstration data.
 
-The exact files served by the application are versioned in [`samples/`](samples/) so reviewers can inspect the schemas directly from GitHub.
+Each input panel includes a realistic sample CSV that serves as both a schema example and an end-to-end evaluation dataset. The same files are available in the [`samples/`](samples/) directory.
 
-PDF and PowerPoint exports use the Community Edition's plum-and-apricot reporting identity. The PowerPoint includes an executive scorecard, trend and channel charts, recommendations, and measurement limitations.
+## Decision Copilot
 
-## Decision Copilot modes
+The hosted Community Edition does not require a paid AI service. Its deterministic Python decision engine evaluates channel performance, historical efficiency, uncertainty, and diminishing returns before producing a structured recommendation.
 
-The Community Edition remains useful without a paid AI service. Its local Python decision engine parses supported questions, evaluates channel performance, bootstraps historical weekly efficiency, applies a diminishing-return penalty, and returns a structured recommendation with evidence, assumptions, risks, and a testable next step.
+Example questions include:
 
-Supported question patterns include:
+* `Where should I invest an additional $10K?`
+* `Which channel is most efficient?`
+* `Which channel should I investigate?`
+* `What if Paid Search spend increases by 20%?`
 
-- `Where should I invest an additional $10K?`
-- `Which channel is most efficient?`
-- `Which channel should I investigate?`
-- `What if Paid Search spend increases 20%?`
+Recommendations include supporting evidence, assumptions, risks, and a suggested validation step.
 
-These scenarios are directional decision support, not causal forecasts. Material budget changes should be validated with holdouts, geo experiments, or randomized tests.
+These scenarios provide directional decision support rather than causal forecasts. Material budget changes should be validated using holdouts, geo experiments, or randomized tests.
 
-Users running their own clone may optionally set `OPENAI_API_KEY` in a local `.env` file. In that mode, the same Python engine performs the calculations first and the language model only explains the supplied evidence. The public demonstration does not include an API key and makes no external AI calls.
+## Optional local AI explanation
+
+The public Streamlit application does not contain an OpenAI API key and does not make paid AI calls on behalf of users.
+
+People running the project locally may optionally supply their own OpenAI API key. The Python decision engine performs the calculations first; the language model is used only to explain the supplied evidence in natural language.
 
 ```text
 OPENAI_API_KEY=
 OPENAI_MODEL=gpt-4.1-mini
 ```
 
-Never commit `.env` or a real API key. The repository includes only `.env.example` with a blank placeholder.
+API usage is billed to the key owner. Never commit a `.env` file or real API key. The repository includes only `.env.example` with an empty placeholder.
 
-The private Professional Edition roadmap adds governed AI access, authenticated client workspaces, marketing-platform connectors, scheduled refreshes, report approvals, and delivery automation. Those capabilities are intentionally not represented as Community Edition features.
+## Editions
 
-The Streamlit server and application validation both enforce the 25 MB per-file limit so the interface and backend behavior remain consistent.
+This repository contains the public Community Edition, designed for portfolio demonstration, learning, and non-commercial evaluation.
 
-Copyright is retained by the author. No open-source license is granted by this distribution. Consult qualified counsel before selecting a source-available or commercial license.
+A separate private edition may be developed for consulting engagements, including client-specific data integrations, governed workspaces, scheduled reporting, and delivery workflows.
 
-Run with `pip install -e .` and `streamlit run app/streamlit_app.py`.
+## Measurement limitations
+
+Marketing mix and attribution results are observational estimates and should not be interpreted as proof of causality.
+
+Marketing mix modeling also requires sufficient historical coverage for model training and holdout validation. When the selected dataset does not meet the minimum requirement, the application keeps campaign analysis available and clearly explains why the model cannot be fitted.
+
+## Application limits
+
+Uploads support:
+
+* Up to five campaign CSV files
+* Up to 25 MB per file
+* Up to 250,000 combined campaign rows
+* Daily `date × channel × campaign` data
+
+Larger or event-level datasets should be aggregated before upload.
+
+## Technology
+
+* Python
+* Streamlit
+* Pandas
+* NumPy
+* SciPy
+* Plotly
+* SQLAlchemy
+* ReportLab
+* python-pptx
+* Pytest
+* Ruff
+* GitHub Actions
+
+## Run locally
+
+Python 3.11 or later is required.
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Install the project:
+
+```bash
+pip install -e .
+```
+
+Run the application:
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+On Windows, the application can also be run without activating the virtual environment:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py
+```
+
+## Quality checks
+
+Run code-quality checks:
+
+```bash
+ruff check .
+```
+
+Run the automated test suite:
+
+```bash
+pytest -q
+```
+
+GitHub Actions runs these checks automatically when repository updates are pushed.
